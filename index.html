@@ -108,6 +108,14 @@ main,footer{position:relative;z-index:2}
 .net-node.is-active{stroke:var(--accent);stroke-opacity:1;fill:var(--accent);transform:scale(1.32);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--accent) 55%,transparent))}
 .foot-reveal{opacity:0;transform:translateY(10px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--stagger,0) * 110ms)}
 .site-footer.is-visible .foot-reveal{opacity:1;transform:none}
+@media(min-width:1201px){
+  .site-footer{padding:26px 0 18px}
+  .foot-shell{width:96%;max-width:none;padding-inline:2.5vw}
+  .foot-grid{grid-template-columns:minmax(220px,.88fr) minmax(340px,1.42fr) minmax(150px,.7fr);column-gap:clamp(56px,7.5vw,148px);align-items:center}
+  .foot-nav-list{display:grid;grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:clamp(28px,3.6vw,58px);row-gap:1px}
+  .foot-node-link{padding:1.5px 0}
+  .foot-bottom{margin-top:18px;padding-top:12px}
+}
 @media(max-width:900px){
   .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,6vw,64px);row-gap:26px}
   .foot-col-identity{grid-column:1/-1}
@@ -283,6 +291,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
   const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
   const mobileQuery=window.matchMedia('(max-width: 640px)');
   const tabletQuery=window.matchMedia('(max-width: 900px)');
+  const desktopWideQuery=window.matchMedia('(min-width: 1201px)');
   const profileMap={
     'projects':['github'],
     'github-activity':['github'],
@@ -441,6 +450,71 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     const fanSpan=Math.min(36,Math.max(16,idRect.height*0.34));
 
     let idx=0;
+    if(desktopWideQuery.matches){
+      const navByKey=new Map(navEls.map(el=>[el.dataset.nav,el]));
+      const col1=navEls.slice(0,5);
+      const col2=navEls.slice(5);
+
+      col1.forEach((navEl,i)=>{
+        const navKey=navEl.dataset.nav;
+        const r=navEl.getBoundingClientRect();
+        const inX=r.left-stageRect.left-10;
+        const midY=r.top-stageRect.top+r.height*0.5;
+        const t=col1.length>1?(i/(col1.length-1)-0.5):0;
+        const origY=idCenterY+t*fanSpan;
+
+        const origNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:origY.toFixed(1),r:'2.1','data-from':'identity','data-to':'nav:'+navKey});
+        origNode.style.setProperty('--node-delay',(i*45+60)+'ms');
+        svg.appendChild(origNode);
+        nodeElements.push(origNode);
+
+        addConnection('identity','nav:'+navKey,idOutX,origY,inX,midY,idx++,revealed);
+      });
+
+      col2.forEach((navEl2,i)=>{
+        const navEl1=col1[i];
+        if(!navEl1)return;
+        const k1=navEl1.dataset.nav,k2=navEl2.dataset.nav;
+        const r1=navEl1.getBoundingClientRect(),r2=navEl2.getBoundingClientRect();
+        const x1=r1.right-stageRect.left+8,y1=r1.top-stageRect.top+r1.height*0.5;
+        const x2=r2.left-stageRect.left-8,y2=r2.top-stageRect.top+r2.height*0.5;
+
+        const n1=makeEl('circle',{class:'net-node',cx:x1.toFixed(1),cy:y1.toFixed(1),r:'2','data-from':'nav:'+k1,'data-to':'nav:'+k2});
+        n1.style.setProperty('--node-delay',(idx*45+90)+'ms');
+        svg.appendChild(n1);
+        nodeElements.push(n1);
+
+        addConnection('nav:'+k1,'nav:'+k2,x1,y1,x2,y2,idx++,revealed);
+      });
+
+      const wideProfilePairs=[
+        ['github-activity',['github']],
+        ['programming',['leetcode','codeforces','codechef']]
+      ];
+      for(const [navKey,targets] of wideProfilePairs){
+        const navEl=navByKey.get(navKey);
+        if(!navEl)continue;
+        const r=navEl.getBoundingClientRect();
+        const outX=r.right-stageRect.left+10;
+        const midY=r.top-stageRect.top+r.height*0.5;
+
+        const outNode=makeEl('circle',{class:'net-node',cx:outX.toFixed(1),cy:midY.toFixed(1),r:'2.3','data-from':'nav:'+navKey,'data-to':'nav:'+navKey});
+        outNode.style.setProperty('--node-delay',(idx*55+120)+'ms');
+        svg.appendChild(outNode);
+        nodeElements.push(outNode);
+
+        for(const profKey of targets){
+          const profEl=profileEls.get(profKey);
+          if(!profEl)continue;
+          const pr=profEl.getBoundingClientRect();
+          const inX=pr.left-stageRect.left-10;
+          const profY=pr.top-stageRect.top+pr.height*0.5;
+          addConnection('nav:'+navKey,'profile:'+profKey,outX,midY,inX,profY,idx++,revealed);
+        }
+      }
+      return;
+    }
+
     if(!tabletQuery.matches){
       navEls.forEach((navEl,i)=>{
         const navKey=navEl.dataset.nav;
@@ -577,6 +651,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
   }
   mobileQuery.addEventListener('change',scheduleBuild);
   tabletQuery.addEventListener('change',scheduleBuild);
+  desktopWideQuery.addEventListener('change',scheduleBuild);
   window.addEventListener('orientationchange',scheduleBuild,{passive:true});
   reducedMotion.addEventListener('change',()=>{
     if(reducedMotion.matches)revealNetwork();
