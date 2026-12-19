@@ -72,6 +72,64 @@ main,footer{position:relative;z-index:2}
 .activity-cell[data-date]:hover{outline:1px solid var(--ink);outline-offset:1px}
 @media(max-width:740px){.activity-calendar{min-width:590px}.activity-top{align-items:flex-start}.activity-top p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.section-enter{animation:none}.nav a::after{transition:none}}
+.site-footer{border-top:1px solid var(--line);padding:52px 0 32px;margin-top:12px}
+.foot-stage{position:relative}
+.foot-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.foot-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,.85fr);column-gap:54px;align-items:start}
+.foot-col{min-width:0}
+.foot-identity{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;transition:border-color .3s ease,box-shadow .3s ease}
+.foot-identity.is-active{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 25%,transparent)}
+.foot-badge{display:inline-flex;align-items:center;gap:7px;font:500 11px/1.2 ui-monospace,SFMono-Regular,monospace;color:var(--muted);letter-spacing:.02em;margin-bottom:10px}
+.foot-status-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent)}
+.foot-name{margin:0 0 4px;font-size:18px;font-weight:620;letter-spacing:-.3px;line-height:1.3;color:var(--ink)}
+.foot-tagline{margin:0 0 12px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.foot-email{display:inline-block;font:500 12.5px/1.5 ui-monospace,SFMono-Regular,monospace;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line);margin-bottom:14px;transition:color .2s ease,text-decoration-color .2s ease;word-break:break-word}
+.foot-email:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.foot-socials{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.foot-social{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--muted);transition:transform .24s cubic-bezier(.22,1,.36,1),color .2s ease,border-color .2s ease,background-color .2s ease}
+.foot-social:hover,.foot-social:focus-visible{color:var(--accent);border-color:var(--accent);transform:translateY(-2px) scale(1.06)}
+.foot-label{margin:0 0 12px;font:600 11.5px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.foot-node-link{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 0;font-size:13.5px;line-height:1.45;color:var(--muted);transition:color .2s ease,transform .2s ease}
+.foot-profile-list .foot-node-link{display:flex;width:100%}
+.foot-node-link:hover,.foot-node-link:focus-visible,.foot-node-link.is-active{color:var(--accent)}
+.foot-node-link:hover,.foot-node-link:focus-visible{transform:translateX(2px)}
+.foot-handle{font:400 11.5px/1.3 ui-monospace,SFMono-Regular,monospace;color:var(--muted);opacity:.78;transition:color .2s ease,opacity .2s ease}
+.foot-node-link:hover .foot-handle,.foot-node-link.is-active .foot-handle{color:var(--accent);opacity:1}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.foot-top{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);border-radius:5px;padding:5px 10px;color:var(--muted);font-size:12px;line-height:1.3;transition:color .2s ease,border-color .2s ease,background-color .2s ease,transform .2s ease}
+.foot-top svg{transition:transform .24s cubic-bezier(.22,1,.36,1)}
+.foot-top:hover,.foot-top:focus-visible{color:var(--ink);border-color:var(--accent);background:var(--panel)}
+.foot-top:hover svg{transform:translateY(-2px);color:var(--accent)}
+.net-path{fill:none;stroke:var(--line);stroke-width:1.15;stroke-linecap:round;transition:stroke .28s ease,stroke-width .28s ease,filter .28s ease,stroke-dashoffset .85s cubic-bezier(.22,1,.36,1)}
+.net-path.is-active{stroke:var(--accent);stroke-width:1.55;filter:drop-shadow(0 0 4px var(--accent))}
+.net-pulse{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:12 240;opacity:0;transition:opacity .35s ease,stroke-width .25s ease}
+.site-footer.is-visible .net-pulse{opacity:.38;animation:netPulse 5.8s linear infinite;animation-delay:var(--pulse-delay,0s)}
+.site-footer.is-visible .net-pulse.is-active{opacity:.95;stroke-width:2;filter:drop-shadow(0 0 4px var(--accent))}
+@keyframes netPulse{from{stroke-dashoffset:252}to{stroke-dashoffset:0}}
+.net-node{fill:var(--bg);stroke:var(--line);stroke-width:1.35;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .4s ease,stroke .28s ease,fill .28s ease,transform .28s cubic-bezier(.22,1,.36,1),filter .28s ease}
+.site-footer.is-visible .net-node{opacity:1;transition-delay:var(--node-delay,0ms),0ms,0ms,0ms,0ms}
+.net-node.is-active{stroke:var(--accent);fill:var(--accent);transform:scale(1.42);filter:drop-shadow(0 0 5px var(--accent))}
+.foot-reveal{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--stagger,0) * 90ms)}
+.site-footer.is-visible .foot-reveal{opacity:1;transform:none}
+@media(max-width:860px){.foot-grid{column-gap:36px}}
+@media(max-width:740px){
+  .site-footer{padding:40px 0 28px}
+  .foot-svg{display:none}
+  .foot-grid{grid-template-columns:1fr;gap:28px}
+  .foot-list{border-left:1px solid var(--line);padding-left:14px;gap:6px}
+  .foot-node-link{position:relative}
+  .foot-node-link::before{content:"";position:absolute;left:-17.5px;top:50%;width:6px;height:6px;border-radius:50%;background:var(--bg);border:1.3px solid var(--line);transform:translateY(-50%);transition:border-color .2s ease,background-color .2s ease}
+  .foot-node-link:hover::before,.foot-node-link:focus-visible::before{border-color:var(--accent);background:var(--accent)}
+  .foot-bottom{margin-top:28px}
+}
+@media(prefers-reduced-motion:reduce){
+  .foot-reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .net-path{stroke-dashoffset:0!important;transition:stroke .2s ease!important}
+  .net-pulse{display:none!important;animation:none!important}
+  .net-node{opacity:1!important;transition:none!important}
+  .foot-social,.foot-top,.foot-top svg,.foot-node-link{transition:none!important;transform:none!important}
+}
 </style>
 </head>
 <body><div class="scroll-progress" aria-hidden="true"></div><div id="snowfall" aria-hidden="true"></div><header class="top"><div class="shell"><nav class="nav" id="nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#hackathons">Hackathons</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><div class="headercontrols"><button class="theme menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button><button class="theme" id="theme" aria-label="Switch color theme">Light</button></div></div></header>
@@ -96,7 +154,73 @@ main,footer{position:relative;z-index:2}
 </div></section>
 <section id="education"><div class="heading"><h2>Education</h2></div><div class="edu"><div><h3>B.Tech · Electronics and Communication Engineering</h3><p>Acropolis Institute of Technology &amp; Research · RGPV, Indore</p></div><div class="date">Expected 2029</div></div></section>
 <section id="contact"><div class="heading"><h2>Contact</h2></div><div class="contact"><p>Interested in backend engineering, AI or software projects? Feel free to reach out.</p><a href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a></div></section>
-</main><footer><div class="shell foot"><span>© 2026 Arijeet Singh</span><a href="#home">Back to top</a></div></footer>
+</main><footer class="site-footer" id="site-footer">
+  <div class="shell">
+    <div class="foot-stage" id="foot-stage">
+      <svg class="foot-svg" id="foot-svg" aria-hidden="true"></svg>
+      <div class="foot-grid">
+        <div class="foot-col foot-reveal" style="--stagger:0">
+          <div class="foot-identity" id="foot-identity" data-node="identity">
+            <div class="foot-badge">
+              <span class="foot-status-dot" aria-hidden="true"></span>
+              <span>Portfolio · v2026</span>
+            </div>
+            <h2 class="foot-name">Arijeet Singh</h2>
+            <p class="foot-tagline">AI, Backend &amp; Distributed Systems.</p>
+            <a class="foot-email" href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a>
+            <div class="foot-socials" aria-label="Social and developer links">
+              <a class="foot-social" href="https://github.com/notarijeet" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a class="foot-social" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 4.5-7 7 7 7"/><path d="M12 19.5h5.5a2 2 0 0 0 1.4-3.4l-2.9-2.9"/><path d="M14.5 9.5h4"/></svg>
+              </a>
+              <a class="foot-social" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" aria-label="Codeforces" title="Codeforces">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="3.5" height="9" rx="1"/><rect x="10.25" y="5" width="3.5" height="14" rx="1"/><rect x="16.5" y="13" width="3.5" height="6" rx="1"/></svg>
+              </a>
+              <a class="foot-social" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" aria-label="CodeChef" title="CodeChef">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg>
+              </a>
+              <a class="foot-social" href="mailto:sssarijeet@gmail.com" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="foot-col foot-reveal" style="--stagger:1">
+          <h3 class="foot-label">Navigation</h3>
+          <ul class="foot-list foot-nav-list">
+            <li><a class="foot-node-link" href="#home" data-nav="home">Home</a></li>
+            <li><a class="foot-node-link" href="#experience" data-nav="experience">Experience</a></li>
+            <li><a class="foot-node-link" href="#projects" data-nav="projects">Projects</a></li>
+            <li><a class="foot-node-link" href="#hackathons" data-nav="hackathons">Hackathons</a></li>
+            <li><a class="foot-node-link" href="#github-activity" data-nav="github-activity">GitHub Activity</a></li>
+            <li><a class="foot-node-link" href="#programming" data-nav="programming">Competitive Programming</a></li>
+            <li><a class="foot-node-link" href="#skills" data-nav="skills">Skills</a></li>
+            <li><a class="foot-node-link" href="#education" data-nav="education">Education</a></li>
+            <li><a class="foot-node-link" href="#contact" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col foot-reveal" style="--stagger:2">
+          <h3 class="foot-label">Developer Profiles</h3>
+          <ul class="foot-list foot-profile-list">
+            <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github"><span>GitHub</span><span class="foot-handle">@notarijeet</span></a></li>
+            <li><a class="foot-node-link" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-profile="leetcode"><span>LeetCode</span><span class="foot-handle">notarijeet_09</span></a></li>
+            <li><a class="foot-node-link" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-profile="codeforces"><span>Codeforces</span><span class="foot-handle">notarijeet09</span></a></li>
+            <li><a class="foot-node-link" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-profile="codechef"><span>CodeChef</span><span class="foot-handle">notarijeets_12</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom foot-reveal" style="--stagger:3">
+      <span>© 2026 Arijeet Singh</span>
+      <button type="button" class="foot-top" id="foot-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3"/><path d="M3.5 7.5 8 3l4.5 4.5"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
 <script>const root=document.documentElement,theme=document.getElementById('theme');function setTheme(v){root.dataset.theme=v;theme.textContent=v==='dark'?'Light':'Dark';try{localStorage.setItem('arijeet-theme',v)}catch(e){}}let saved;try{saved=localStorage.getItem('arijeet-theme')}catch(e){}setTheme(saved==='light'?'light':'dark');theme.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark'));const menu=document.getElementById('menu'),nav=document.getElementById('nav');const mobile=window.matchMedia('(max-width:820px)');function setMenu(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu'}menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});mobile.addEventListener('change',()=>setMenu(false));</script>
 <script>
 (()=>{const layer=document.getElementById('snowfall');const fragment=document.createDocumentFragment();const count=window.matchMedia('(max-width: 740px)').matches?30:65;
@@ -148,5 +272,247 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
   for(const event of ['pointerdown','touchstart','keydown','resize','hashchange'])window.addEventListener(event,stop,{passive:true});
   motion.addEventListener('change',stop);
   desktop.addEventListener('change',stop);
+})();
+</script>
+<script>
+(()=>{
+  const footer=document.getElementById('site-footer');
+  const stage=document.getElementById('foot-stage');
+  const svg=document.getElementById('foot-svg');
+  const identity=document.getElementById('foot-identity');
+  const topBtn=document.getElementById('foot-top');
+  if(!footer||!stage||!svg||!identity)return;
+
+  const NS='http://www.w3.org/2000/svg';
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const mobileQuery=window.matchMedia('(max-width: 740px)');
+  const profileMap={
+    'projects':['github'],
+    'github-activity':['github'],
+    'programming':['leetcode','codeforces','codechef']
+  };
+
+  let revealed=reducedMotion.matches;
+  let rafId=0;
+  let pathElements=[];
+  let pulseElements=[];
+  let nodeElements=[];
+
+  if(revealed)footer.classList.add('is-visible');
+
+  function makeEl(tag,attrs){
+    const el=document.createElementNS(NS,tag);
+    for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));
+    return el;
+  }
+
+  function curvePath(x1,y1,x2,y2){
+    const dx=(x2-x1)*0.52;
+    return `M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${(x1+dx).toFixed(1)} ${y1.toFixed(1)}, ${(x2-dx).toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+  }
+
+  function addConnection(fromKey,toKey,x1,y1,x2,y2,index,drawNow){
+    const d=curvePath(x1,y1,x2,y2);
+    const path=makeEl('path',{class:'net-path',d,'data-from':fromKey,'data-to':toKey});
+    const pulse=makeEl('path',{class:'net-pulse',d,'data-from':fromKey,'data-to':toKey});
+    pulse.style.setProperty('--pulse-delay',((index%6)*-0.95).toFixed(2)+'s');
+
+    svg.appendChild(path);
+    svg.appendChild(pulse);
+
+    const len=path.getTotalLength();
+    if(drawNow||reducedMotion.matches){
+      path.style.strokeDasharray='none';
+      path.style.strokeDashoffset='0';
+    }else{
+      path.style.strokeDasharray=len.toFixed(1);
+      path.style.strokeDashoffset=len.toFixed(1);
+      path.dataset.len=len.toFixed(1);
+      path.dataset.idx=String(index);
+    }
+
+    pathElements.push(path);
+    pulseElements.push(pulse);
+
+    const endNode=makeEl('circle',{class:'net-node',cx:x2.toFixed(1),cy:y2.toFixed(1),r:'2.8','data-from':fromKey,'data-to':toKey});
+    endNode.style.setProperty('--node-delay',(index*55+180)+'ms');
+    svg.appendChild(endNode);
+    nodeElements.push(endNode);
+  }
+
+  function buildNetwork(){
+    svg.replaceChildren();
+    pathElements=[];
+    pulseElements=[];
+    nodeElements=[];
+
+    if(mobileQuery.matches)return;
+
+    const stageRect=stage.getBoundingClientRect();
+    if(stageRect.width<10||stageRect.height<10)return;
+
+    const idRect=identity.getBoundingClientRect();
+    const idOutX=idRect.right-stageRect.left;
+    const idOutY=idRect.top-stageRect.top+idRect.height*0.5;
+
+    const startNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:idOutY.toFixed(1),r:'3.3','data-from':'identity','data-to':'identity'});
+    startNode.style.setProperty('--node-delay','60ms');
+    svg.appendChild(startNode);
+    nodeElements.push(startNode);
+
+    const navEls=Array.from(stage.querySelectorAll('[data-nav]'));
+    const profileEls=new Map(Array.from(stage.querySelectorAll('[data-profile]')).map(el=>[el.dataset.profile,el]));
+
+    let idx=0;
+    for(const navEl of navEls){
+      const navKey=navEl.dataset.nav;
+      const r=navEl.getBoundingClientRect();
+      const inX=r.left-stageRect.left-9;
+      const midY=r.top-stageRect.top+r.height*0.5;
+      addConnection('identity','nav:'+navKey,idOutX,idOutY,inX,midY,idx++,revealed);
+    }
+
+    for(const navEl of navEls){
+      const navKey=navEl.dataset.nav;
+      const targets=profileMap[navKey];
+      if(!targets)continue;
+
+      const r=navEl.getBoundingClientRect();
+      const outX=r.right-stageRect.left+9;
+      const midY=r.top-stageRect.top+r.height*0.5;
+
+      const outNode=makeEl('circle',{class:'net-node',cx:outX.toFixed(1),cy:midY.toFixed(1),r:'2.8','data-from':'nav:'+navKey,'data-to':'nav:'+navKey});
+      outNode.style.setProperty('--node-delay',(idx*55+120)+'ms');
+      svg.appendChild(outNode);
+      nodeElements.push(outNode);
+
+      for(const profKey of targets){
+        const profEl=profileEls.get(profKey);
+        if(!profEl)continue;
+        const pr=profEl.getBoundingClientRect();
+        const inX=pr.left-stageRect.left-9;
+        const profY=pr.top-stageRect.top+pr.height*0.5;
+        addConnection('nav:'+navKey,'profile:'+profKey,outX,midY,inX,profY,idx++,revealed);
+      }
+    }
+  }
+
+  function revealNetwork(){
+    if(revealed)return;
+    revealed=true;
+    footer.classList.add('is-visible');
+    requestAnimationFrame(()=>{
+      for(const path of pathElements){
+        const i=Number(path.dataset.idx||0);
+        path.style.transitionDelay=(i*55)+'ms';
+        path.style.strokeDashoffset='0';
+      }
+    });
+  }
+
+  function clearActive(){
+    identity.classList.remove('is-active');
+    stage.querySelectorAll('.foot-node-link.is-active').forEach(el=>el.classList.remove('is-active'));
+    for(const el of pathElements)el.classList.remove('is-active');
+    for(const el of pulseElements)el.classList.remove('is-active');
+    for(const el of nodeElements)el.classList.remove('is-active');
+  }
+
+  function activateKey(key){
+    clearActive();
+    const matchedNodes=new Set([key]);
+
+    for(const el of pathElements){
+      const from=el.dataset.from,to=el.dataset.to;
+      if(from===key||to===key){
+        el.classList.add('is-active');
+        matchedNodes.add(from);
+        matchedNodes.add(to);
+      }
+    }
+    for(const el of pulseElements){
+      const from=el.dataset.from,to=el.dataset.to;
+      if(from===key||to===key)el.classList.add('is-active');
+    }
+    for(const el of nodeElements){
+      const from=el.dataset.from,to=el.dataset.to;
+      if(from===key||to===key||(matchedNodes.has(from)&&matchedNodes.has(to))){
+        el.classList.add('is-active');
+      }
+    }
+
+    if(matchedNodes.has('identity'))identity.classList.add('is-active');
+    for(const target of matchedNodes){
+      if(target.startsWith('nav:')){
+        const link=stage.querySelector(`[data-nav="${target.slice(4)}"]`);
+        if(link)link.classList.add('is-active');
+      }else if(target.startsWith('profile:')){
+        const link=stage.querySelector(`[data-profile="${target.slice(8)}"]`);
+        if(link)link.classList.add('is-active');
+      }
+    }
+  }
+
+  stage.querySelectorAll('[data-nav]').forEach(el=>{
+    const key='nav:'+el.dataset.nav;
+    el.addEventListener('pointerenter',()=>activateKey(key));
+    el.addEventListener('focus',()=>activateKey(key));
+    el.addEventListener('pointerleave',clearActive);
+    el.addEventListener('blur',clearActive);
+  });
+
+  stage.querySelectorAll('[data-profile]').forEach(el=>{
+    const key='profile:'+el.dataset.profile;
+    el.addEventListener('pointerenter',()=>activateKey(key));
+    el.addEventListener('focus',()=>activateKey(key));
+    el.addEventListener('pointerleave',clearActive);
+    el.addEventListener('blur',clearActive);
+  });
+
+  identity.addEventListener('pointerenter',()=>activateKey('identity'));
+  identity.addEventListener('pointerleave',clearActive);
+
+  function scheduleBuild(){
+    if(rafId)cancelAnimationFrame(rafId);
+    rafId=requestAnimationFrame(()=>{
+      rafId=0;
+      buildNetwork();
+    });
+  }
+
+  if('ResizeObserver'in window){
+    new ResizeObserver(scheduleBuild).observe(stage);
+  }else{
+    window.addEventListener('resize',scheduleBuild,{passive:true});
+  }
+  mobileQuery.addEventListener('change',scheduleBuild);
+  reducedMotion.addEventListener('change',()=>{
+    if(reducedMotion.matches)revealNetwork();
+    scheduleBuild();
+  });
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(scheduleBuild);
+
+  scheduleBuild();
+
+  if(!revealed&&'IntersectionObserver'in window){
+    const io=new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        if(entry.isIntersecting){
+          revealNetwork();
+          io.disconnect();
+          break;
+        }
+      }
+    },{threshold:0.12});
+    io.observe(footer);
+  }else{
+    revealNetwork();
+  }
+
+  if(topBtn){
+    topBtn.addEventListener('click',()=>{
+      window.scrollTo({top:0,behavior:reducedMotion.matches?'auto':'smooth'});
+    });
+  }
 })();
 </script></body></html>
