@@ -72,27 +72,30 @@ main,footer{position:relative;z-index:2}
 .activity-cell[data-date]:hover{outline:1px solid var(--ink);outline-offset:1px}
 @media(max-width:740px){.activity-calendar{min-width:590px}.activity-top{align-items:flex-start}.activity-top p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.section-enter{animation:none}.nav a::after{transition:none}}
-.site-footer{position:relative;border-top:1px solid var(--line);padding:48px 0 30px;margin-top:12px;background:color-mix(in srgb,var(--bg) 58%,transparent)}
+.site-footer{position:relative;width:100%;overflow-x:clip;border-top:1px solid var(--line);padding:clamp(32px,4vw,44px) 0 clamp(22px,3vw,28px);margin-top:12px;background:color-mix(in srgb,var(--bg) 58%,transparent)}
+.foot-shell{width:100%;max-width:1440px;margin:0 auto;padding-inline:clamp(20px,5vw,72px)}
 .foot-stage{position:relative}
 .foot-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
-.foot-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.15fr) minmax(0,.72fr);column-gap:64px;align-items:start}
+.foot-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(36px,6.5vw,120px);row-gap:24px;align-items:start}
 .foot-col{min-width:0}
-.foot-identity{background:color-mix(in srgb,var(--panel) 32%,transparent);border:1px solid color-mix(in srgb,var(--line) 75%,transparent);border-radius:6px;padding:14px 15px 13px;transition:border-color .35s ease,background-color .35s ease}
+.foot-col-identity{display:flex;justify-content:flex-start}
+.foot-col-nav,.foot-col-profiles{display:flex;flex-direction:column;align-items:flex-start}
+.foot-identity{width:100%;max-width:340px;background:color-mix(in srgb,var(--panel) 32%,transparent);border:1px solid color-mix(in srgb,var(--line) 75%,transparent);border-radius:6px;padding:13px 15px 12px;transition:border-color .35s ease,background-color .35s ease}
 .foot-identity.is-active{border-color:color-mix(in srgb,var(--accent) 65%,transparent);background:color-mix(in srgb,var(--panel) 48%,transparent)}
-.foot-name{margin:0 0 3px;font-size:16px;font-weight:610;letter-spacing:-.25px;line-height:1.3;color:var(--ink)}
-.foot-tagline{margin:0 0 9px;font-size:13px;line-height:1.5;color:var(--muted)}
-.foot-email{display:inline-block;font:400 12px/1.45 ui-monospace,SFMono-Regular,monospace;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line);margin-bottom:11px;transition:color .25s ease,text-decoration-color .25s ease;word-break:break-word}
+.foot-name{margin:0 0 2px;font-size:16px;font-weight:610;letter-spacing:-.25px;line-height:1.3;color:var(--ink)}
+.foot-tagline{margin:0 0 8px;font-size:13px;line-height:1.45;color:var(--muted)}
+.foot-email{display:inline-block;font:400 12px/1.4 ui-monospace,SFMono-Regular,monospace;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line);margin-bottom:10px;transition:color .25s ease,text-decoration-color .25s ease;word-break:break-word}
 .foot-email:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .foot-socials{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .foot-social{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:5px;border:1px solid color-mix(in srgb,var(--line) 80%,transparent);background:transparent;color:var(--muted);transition:transform .28s cubic-bezier(.22,1,.36,1),color .25s ease,border-color .25s ease}
 .foot-social:hover,.foot-social:focus-visible{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 70%,transparent);transform:translateY(-1.5px) scale(1.05)}
-.foot-label{margin:0 0 9px;font:600 11px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
-.foot-node-link{display:inline-flex;align-items:center;padding:2.5px 0;font:400 12.5px/1.35 ui-monospace,SFMono-Regular,monospace;color:var(--muted);transition:color .25s ease,transform .25s ease}
+.foot-label{margin:0 0 8px;font:600 11px/1.3 ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1px}
+.foot-node-link{display:inline-flex;align-items:center;padding:2px 0;font:400 12.5px/1.32 ui-monospace,SFMono-Regular,monospace;color:var(--muted);transition:color .25s ease,transform .25s ease}
 .foot-node-link:hover,.foot-node-link:focus-visible,.foot-node-link.is-active{color:var(--accent)}
 .foot-node-link:hover,.foot-node-link:focus-visible{transform:translateX(2px)}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:30px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--line) 75%,transparent);color:var(--muted);font:400 12px/1.4 ui-monospace,SFMono-Regular,monospace}
-.foot-top{display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:2px 0;color:var(--muted);font:400 12px/1.3 ui-monospace,SFMono-Regular,monospace;transition:color .25s ease}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 16px;margin-top:clamp(22px,3vw,28px);padding-top:14px;border-top:1px solid color-mix(in srgb,var(--line) 75%,transparent);color:var(--muted);font:400 12px/1.4 ui-monospace,SFMono-Regular,monospace}
+.foot-top{display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:4px 0;color:var(--muted);font:400 12px/1.3 ui-monospace,SFMono-Regular,monospace;transition:color .25s ease}
 .foot-top svg{transition:transform .28s cubic-bezier(.22,1,.36,1)}
 .foot-top:hover,.foot-top:focus-visible{color:var(--accent)}
 .foot-top:hover svg{transform:translateY(-2px)}
@@ -107,22 +110,28 @@ main,footer{position:relative;z-index:2}
 .net-node.is-active{stroke:var(--accent);stroke-opacity:1;fill:var(--accent);transform:scale(1.32);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--accent) 55%,transparent))}
 .foot-reveal{opacity:0;transform:translateY(10px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--stagger,0) * 110ms)}
 .site-footer.is-visible .foot-reveal{opacity:1;transform:none}
-@media(max-width:860px){.foot-grid{column-gap:42px}}
-@media(max-width:740px){
-  .site-footer{padding:38px 0 26px}
-  .foot-svg{display:none}
-  .foot-grid{grid-template-columns:1fr;gap:24px}
-  .foot-list{border-left:1px solid var(--line);padding-left:14px;gap:4px}
-  .foot-node-link{position:relative}
-  .foot-node-link::before{content:"";position:absolute;left:-17.5px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--bg);border:1.15px solid var(--muted);transform:translateY(-50%);transition:border-color .25s ease,background-color .25s ease}
-  .foot-node-link:hover::before,.foot-node-link:focus-visible::before{border-color:var(--accent);background:var(--accent)}
-  .foot-bottom{margin-top:24px}
+@media(max-width:900px){
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,6vw,64px);row-gap:26px}
+  .foot-col-identity{grid-column:1/-1}
+  .foot-identity{max-width:440px}
 }
+@media(max-width:640px){
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(16px,5vw,28px);row-gap:26px}
+  .foot-identity{max-width:none}
+  .foot-social{width:34px;height:34px}
+  .foot-list{padding-left:16px;gap:2px}
+  .foot-node-link{min-height:34px;padding:5px 0;font-size:clamp(11.5px,3.1vw,12.5px)}
+  .foot-list li{opacity:0;transform:translateY(6px);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1);transition-delay:calc(180ms + var(--item-idx,0) * 45ms)}
+  .site-footer.is-visible .foot-list li{opacity:1;transform:none}
+  .site-footer.is-visible .net-node.is-pulse-node{animation:mobileNodeGlow 7.2s ease-in-out infinite;animation-delay:var(--glow-delay,0s)}
+  .foot-top{min-height:36px;padding:6px 0}
+}
+@keyframes mobileNodeGlow{0%,100%,18%{stroke:var(--muted);stroke-opacity:.6;fill:var(--bg)}8%{stroke:var(--accent);stroke-opacity:1;fill:var(--accent);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--accent) 55%,transparent))}}
 @media(prefers-reduced-motion:reduce){
-  .foot-reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .foot-reveal,.foot-list li{opacity:1!important;transform:none!important;transition:none!important}
   .net-path{stroke-dashoffset:0!important;transition:stroke .2s ease!important}
   .net-pulse{display:none!important;animation:none!important}
-  .net-node{opacity:1!important;transition:none!important}
+  .net-node{opacity:1!important;animation:none!important;transition:none!important}
   .foot-social,.foot-top,.foot-top svg,.foot-node-link{transition:none!important;transform:none!important}
 }
 </style>
@@ -150,11 +159,11 @@ main,footer{position:relative;z-index:2}
 <section id="education"><div class="heading"><h2>Education</h2></div><div class="edu"><div><h3>B.Tech · Electronics and Communication Engineering</h3><p>Acropolis Institute of Technology &amp; Research · RGPV, Indore</p></div><div class="date">Expected 2029</div></div></section>
 <section id="contact"><div class="heading"><h2>Contact</h2></div><div class="contact"><p>Interested in backend engineering, AI or software projects? Feel free to reach out.</p><a href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a></div></section>
 </main><footer class="site-footer" id="site-footer">
-  <div class="shell">
+  <div class="foot-shell">
     <div class="foot-stage" id="foot-stage">
       <svg class="foot-svg" id="foot-svg" aria-hidden="true"></svg>
       <div class="foot-grid">
-        <div class="foot-col foot-reveal" style="--stagger:0">
+        <div class="foot-col foot-col-identity foot-reveal" style="--stagger:0">
           <div class="foot-identity" id="foot-identity" data-node="identity">
             <h2 class="foot-name">Arijeet Singh</h2>
             <p class="foot-tagline">AI, Backend &amp; Distributed Systems.</p>
@@ -178,7 +187,7 @@ main,footer{position:relative;z-index:2}
             </div>
           </div>
         </div>
-        <div class="foot-col foot-reveal" style="--stagger:1">
+        <div class="foot-col foot-col-nav foot-reveal" style="--stagger:1">
           <h3 class="foot-label">Navigation</h3>
           <ul class="foot-list foot-nav-list">
             <li><a class="foot-node-link" href="#home" data-nav="home">Home</a></li>
@@ -192,7 +201,7 @@ main,footer{position:relative;z-index:2}
             <li><a class="foot-node-link" href="#contact" data-nav="contact">Contact</a></li>
           </ul>
         </div>
-        <div class="foot-col foot-reveal" style="--stagger:2">
+        <div class="foot-col foot-col-profiles foot-reveal" style="--stagger:2">
           <h3 class="foot-label">Developer Profiles</h3>
           <ul class="foot-list foot-profile-list">
             <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github">GitHub</a></li>
@@ -276,7 +285,8 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
 
   const NS='http://www.w3.org/2000/svg';
   const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-  const mobileQuery=window.matchMedia('(max-width: 740px)');
+  const mobileQuery=window.matchMedia('(max-width: 640px)');
+  const tabletQuery=window.matchMedia('(max-width: 900px)');
   const profileMap={
     'projects':['github'],
     'github-activity':['github'],
@@ -331,16 +341,100 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     nodeElements.push(endNode);
   }
 
+  function addRawPath(d,fromKey,toKey,index,withPulse,pulseDelay){
+    const path=makeEl('path',{class:'net-path',d,'data-from':fromKey,'data-to':toKey});
+    svg.appendChild(path);
+    const len=path.getTotalLength();
+    if(revealed||reducedMotion.matches){
+      path.style.strokeDasharray='none';
+      path.style.strokeDashoffset='0';
+    }else{
+      path.style.strokeDasharray=len.toFixed(1);
+      path.style.strokeDashoffset=len.toFixed(1);
+      path.dataset.len=len.toFixed(1);
+      path.dataset.idx=String(index);
+    }
+    pathElements.push(path);
+    if(withPulse){
+      const pulse=makeEl('path',{class:'net-pulse',d,'data-from':fromKey,'data-to':toKey});
+      pulse.style.setProperty('--pulse-delay',pulseDelay);
+      svg.appendChild(pulse);
+      pulseElements.push(pulse);
+    }
+  }
+
+  function buildMobileNetwork(stageRect){
+    const idRect=identity.getBoundingClientRect();
+    const hubX=idRect.left-stageRect.left+idRect.width*0.5;
+    const hubY=idRect.bottom-stageRect.top;
+
+    const hubNode=makeEl('circle',{class:'net-node',cx:hubX.toFixed(1),cy:hubY.toFixed(1),r:'2.7','data-from':'identity','data-to':'identity'});
+    hubNode.style.setProperty('--node-delay','40ms');
+    svg.appendChild(hubNode);
+    nodeElements.push(hubNode);
+
+    let idx=0;
+    function buildBranch(colSel,listSel,branchKey,attrName,pulseOffset){
+      const col=stage.querySelector(colSel);
+      const links=Array.from(stage.querySelectorAll(listSel+' .foot-node-link'));
+      if(!col||!links.length)return;
+
+      const colRect=col.getBoundingClientRect();
+      const trunkX=colRect.left-stageRect.left+4;
+      const rects=links.map(el=>el.getBoundingClientRect());
+      const ys=rects.map(r=>r.top-stageRect.top+r.height*0.5);
+      const firstY=ys[0],lastY=ys[ys.length-1];
+
+      const dy=Math.max(12,(firstY-hubY)*0.55);
+      const branchD=`M ${hubX.toFixed(1)} ${hubY.toFixed(1)} C ${hubX.toFixed(1)} ${(hubY+dy).toFixed(1)}, ${trunkX.toFixed(1)} ${(firstY-dy).toFixed(1)}, ${trunkX.toFixed(1)} ${firstY.toFixed(1)}`;
+      const trunkD=`M ${trunkX.toFixed(1)} ${firstY.toFixed(1)} L ${trunkX.toFixed(1)} ${lastY.toFixed(1)}`;
+      const fullPulseD=branchD+` L ${trunkX.toFixed(1)} ${lastY.toFixed(1)}`;
+
+      addRawPath(branchD,'identity','branch:'+branchKey,idx++,false,'0s');
+      addRawPath(trunkD,'branch:'+branchKey,'branch:'+branchKey,idx++,false,'0s');
+
+      const pulse=makeEl('path',{class:'net-pulse',d:fullPulseD,'data-from':'identity','data-to':'branch:'+branchKey});
+      pulse.style.setProperty('--pulse-delay',pulseOffset.toFixed(2)+'s');
+      pulse.style.animationDuration='7.2s';
+      svg.appendChild(pulse);
+      pulseElements.push(pulse);
+
+      links.forEach((link,i)=>{
+        const li=link.closest('li');
+        if(li)li.style.setProperty('--item-idx',String(i));
+        const key=(attrName==='nav'?'nav:':'profile:')+link.dataset[attrName];
+        const y=ys[i];
+        const endX=Math.max(trunkX+4,rects[i].left-stageRect.left-4);
+        const tapD=`M ${trunkX.toFixed(1)} ${y.toFixed(1)} L ${endX.toFixed(1)} ${y.toFixed(1)}`;
+        addRawPath(tapD,'branch:'+branchKey,key,idx++,false,'0s');
+
+        const frac=links.length>1?(i/(links.length-1)):0;
+        const glowDelay=(pulseOffset+0.85+frac*1.35).toFixed(2)+'s';
+        const node=makeEl('circle',{class:'net-node is-pulse-node',cx:endX.toFixed(1),cy:y.toFixed(1),r:'2.1','data-from':'branch:'+branchKey,'data-to':key});
+        node.style.setProperty('--node-delay',(idx*35+140)+'ms');
+        node.style.setProperty('--glow-delay',glowDelay);
+        svg.appendChild(node);
+        nodeElements.push(node);
+      });
+    }
+
+    buildBranch('.foot-col-nav','.foot-nav-list','nav','nav',0);
+    buildBranch('.foot-col-profiles','.foot-profile-list','profiles','profile',-3.6);
+  }
+
   function buildNetwork(){
     svg.replaceChildren();
     pathElements=[];
     pulseElements=[];
     nodeElements=[];
 
-    if(mobileQuery.matches)return;
-
     const stageRect=stage.getBoundingClientRect();
     if(stageRect.width<10||stageRect.height<10)return;
+
+    if(mobileQuery.matches){
+      buildMobileNetwork(stageRect);
+      return;
+    }
 
     const idRect=identity.getBoundingClientRect();
     const idOutX=idRect.right-stageRect.left;
@@ -351,21 +445,23 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     const fanSpan=Math.min(36,Math.max(16,idRect.height*0.34));
 
     let idx=0;
-    navEls.forEach((navEl,i)=>{
-      const navKey=navEl.dataset.nav;
-      const r=navEl.getBoundingClientRect();
-      const inX=r.left-stageRect.left-10;
-      const midY=r.top-stageRect.top+r.height*0.5;
-      const t=navEls.length>1?(i/(navEls.length-1)-0.5):0;
-      const origY=idCenterY+t*fanSpan;
+    if(!tabletQuery.matches){
+      navEls.forEach((navEl,i)=>{
+        const navKey=navEl.dataset.nav;
+        const r=navEl.getBoundingClientRect();
+        const inX=r.left-stageRect.left-10;
+        const midY=r.top-stageRect.top+r.height*0.5;
+        const t=navEls.length>1?(i/(navEls.length-1)-0.5):0;
+        const origY=idCenterY+t*fanSpan;
 
-      const origNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:origY.toFixed(1),r:'2.1','data-from':'identity','data-to':'nav:'+navKey});
-      origNode.style.setProperty('--node-delay',(i*45+60)+'ms');
-      svg.appendChild(origNode);
-      nodeElements.push(origNode);
+        const origNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:origY.toFixed(1),r:'2.1','data-from':'identity','data-to':'nav:'+navKey});
+        origNode.style.setProperty('--node-delay',(i*45+60)+'ms');
+        svg.appendChild(origNode);
+        nodeElements.push(origNode);
 
-      addConnection('identity','nav:'+navKey,idOutX,origY,inX,midY,idx++,revealed);
-    });
+        addConnection('identity','nav:'+navKey,idOutX,origY,inX,midY,idx++,revealed);
+      });
+    }
 
     for(const navEl of navEls){
       const navKey=navEl.dataset.nav;
@@ -413,13 +509,21 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     for(const el of nodeElements)el.classList.remove('is-active');
   }
 
+  let touchTimer=0;
   function activateKey(key){
+    if(touchTimer){clearTimeout(touchTimer);touchTimer=0}
     clearActive();
     const matchedNodes=new Set([key]);
 
+    if(mobileQuery.matches){
+      if(key.startsWith('nav:'))matchedNodes.add('branch:nav');
+      else if(key.startsWith('profile:'))matchedNodes.add('branch:profiles');
+      if(key!=='identity')matchedNodes.add('identity');
+    }
+
     for(const el of pathElements){
       const from=el.dataset.from,to=el.dataset.to;
-      if(from===key||to===key){
+      if(from===key||to===key||(mobileQuery.matches&&matchedNodes.has(from)&&matchedNodes.has(to))){
         el.classList.add('is-active');
         matchedNodes.add(from);
         matchedNodes.add(to);
@@ -427,7 +531,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     }
     for(const el of pulseElements){
       const from=el.dataset.from,to=el.dataset.to;
-      if(from===key||to===key)el.classList.add('is-active');
+      if(from===key||to===key||(mobileQuery.matches&&matchedNodes.has(to)))el.classList.add('is-active');
     }
     for(const el of nodeElements){
       const from=el.dataset.from,to=el.dataset.to;
@@ -448,24 +552,19 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     }
   }
 
-  stage.querySelectorAll('[data-nav]').forEach(el=>{
-    const key='nav:'+el.dataset.nav;
-    el.addEventListener('pointerenter',()=>activateKey(key));
+  function bindNodeEvents(el,key){
+    el.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')activateKey(key)});
+    el.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')clearActive()});
+    el.addEventListener('pointerdown',()=>activateKey(key));
+    el.addEventListener('pointerup',()=>{touchTimer=setTimeout(clearActive,450)});
+    el.addEventListener('pointercancel',clearActive);
     el.addEventListener('focus',()=>activateKey(key));
-    el.addEventListener('pointerleave',clearActive);
     el.addEventListener('blur',clearActive);
-  });
+  }
 
-  stage.querySelectorAll('[data-profile]').forEach(el=>{
-    const key='profile:'+el.dataset.profile;
-    el.addEventListener('pointerenter',()=>activateKey(key));
-    el.addEventListener('focus',()=>activateKey(key));
-    el.addEventListener('pointerleave',clearActive);
-    el.addEventListener('blur',clearActive);
-  });
-
-  identity.addEventListener('pointerenter',()=>activateKey('identity'));
-  identity.addEventListener('pointerleave',clearActive);
+  stage.querySelectorAll('[data-nav]').forEach(el=>bindNodeEvents(el,'nav:'+el.dataset.nav));
+  stage.querySelectorAll('[data-profile]').forEach(el=>bindNodeEvents(el,'profile:'+el.dataset.profile));
+  bindNodeEvents(identity,'identity');
 
   function scheduleBuild(){
     if(rafId)cancelAnimationFrame(rafId);
@@ -481,6 +580,8 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     window.addEventListener('resize',scheduleBuild,{passive:true});
   }
   mobileQuery.addEventListener('change',scheduleBuild);
+  tabletQuery.addEventListener('change',scheduleBuild);
+  window.addEventListener('orientationchange',scheduleBuild,{passive:true});
   reducedMotion.addEventListener('change',()=>{
     if(reducedMotion.matches)revealNetwork();
     scheduleBuild();
