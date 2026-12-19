@@ -72,56 +72,51 @@ main,footer{position:relative;z-index:2}
 .activity-cell[data-date]:hover{outline:1px solid var(--ink);outline-offset:1px}
 @media(max-width:740px){.activity-calendar{min-width:590px}.activity-top{align-items:flex-start}.activity-top p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.section-enter{animation:none}.nav a::after{transition:none}}
-.site-footer{border-top:1px solid var(--line);padding:52px 0 32px;margin-top:12px}
+.site-footer{position:relative;border-top:1px solid var(--line);padding:48px 0 30px;margin-top:12px;background:color-mix(in srgb,var(--bg) 58%,transparent)}
 .foot-stage{position:relative}
 .foot-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
-.foot-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,.85fr);column-gap:54px;align-items:start}
+.foot-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.15fr) minmax(0,.72fr);column-gap:64px;align-items:start}
 .foot-col{min-width:0}
-.foot-identity{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;transition:border-color .3s ease,box-shadow .3s ease}
-.foot-identity.is-active{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 25%,transparent)}
-.foot-badge{display:inline-flex;align-items:center;gap:7px;font:500 11px/1.2 ui-monospace,SFMono-Regular,monospace;color:var(--muted);letter-spacing:.02em;margin-bottom:10px}
-.foot-status-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent)}
-.foot-name{margin:0 0 4px;font-size:18px;font-weight:620;letter-spacing:-.3px;line-height:1.3;color:var(--ink)}
-.foot-tagline{margin:0 0 12px;font-size:13.5px;line-height:1.55;color:var(--muted)}
-.foot-email{display:inline-block;font:500 12.5px/1.5 ui-monospace,SFMono-Regular,monospace;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line);margin-bottom:14px;transition:color .2s ease,text-decoration-color .2s ease;word-break:break-word}
+.foot-identity{background:color-mix(in srgb,var(--panel) 32%,transparent);border:1px solid color-mix(in srgb,var(--line) 75%,transparent);border-radius:6px;padding:14px 15px 13px;transition:border-color .35s ease,background-color .35s ease}
+.foot-identity.is-active{border-color:color-mix(in srgb,var(--accent) 65%,transparent);background:color-mix(in srgb,var(--panel) 48%,transparent)}
+.foot-name{margin:0 0 3px;font-size:16px;font-weight:610;letter-spacing:-.25px;line-height:1.3;color:var(--ink)}
+.foot-tagline{margin:0 0 9px;font-size:13px;line-height:1.5;color:var(--muted)}
+.foot-email{display:inline-block;font:400 12px/1.45 ui-monospace,SFMono-Regular,monospace;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line);margin-bottom:11px;transition:color .25s ease,text-decoration-color .25s ease;word-break:break-word}
 .foot-email:hover{color:var(--accent);text-decoration-color:var(--accent)}
-.foot-socials{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.foot-social{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--muted);transition:transform .24s cubic-bezier(.22,1,.36,1),color .2s ease,border-color .2s ease,background-color .2s ease}
-.foot-social:hover,.foot-social:focus-visible{color:var(--accent);border-color:var(--accent);transform:translateY(-2px) scale(1.06)}
-.foot-label{margin:0 0 12px;font:600 11.5px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
-.foot-node-link{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 0;font-size:13.5px;line-height:1.45;color:var(--muted);transition:color .2s ease,transform .2s ease}
-.foot-profile-list .foot-node-link{display:flex;width:100%}
+.foot-socials{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.foot-social{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:5px;border:1px solid color-mix(in srgb,var(--line) 80%,transparent);background:transparent;color:var(--muted);transition:transform .28s cubic-bezier(.22,1,.36,1),color .25s ease,border-color .25s ease}
+.foot-social:hover,.foot-social:focus-visible{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 70%,transparent);transform:translateY(-1.5px) scale(1.05)}
+.foot-label{margin:0 0 9px;font:600 11px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.foot-node-link{display:inline-flex;align-items:center;padding:2.5px 0;font:400 12.5px/1.35 ui-monospace,SFMono-Regular,monospace;color:var(--muted);transition:color .25s ease,transform .25s ease}
 .foot-node-link:hover,.foot-node-link:focus-visible,.foot-node-link.is-active{color:var(--accent)}
 .foot-node-link:hover,.foot-node-link:focus-visible{transform:translateX(2px)}
-.foot-handle{font:400 11.5px/1.3 ui-monospace,SFMono-Regular,monospace;color:var(--muted);opacity:.78;transition:color .2s ease,opacity .2s ease}
-.foot-node-link:hover .foot-handle,.foot-node-link.is-active .foot-handle{color:var(--accent);opacity:1}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
-.foot-top{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);border-radius:5px;padding:5px 10px;color:var(--muted);font-size:12px;line-height:1.3;transition:color .2s ease,border-color .2s ease,background-color .2s ease,transform .2s ease}
-.foot-top svg{transition:transform .24s cubic-bezier(.22,1,.36,1)}
-.foot-top:hover,.foot-top:focus-visible{color:var(--ink);border-color:var(--accent);background:var(--panel)}
-.foot-top:hover svg{transform:translateY(-2px);color:var(--accent)}
-.net-path{fill:none;stroke:var(--line);stroke-width:1.15;stroke-linecap:round;transition:stroke .28s ease,stroke-width .28s ease,filter .28s ease,stroke-dashoffset .85s cubic-bezier(.22,1,.36,1)}
-.net-path.is-active{stroke:var(--accent);stroke-width:1.55;filter:drop-shadow(0 0 4px var(--accent))}
-.net-pulse{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:12 240;opacity:0;transition:opacity .35s ease,stroke-width .25s ease}
-.site-footer.is-visible .net-pulse{opacity:.38;animation:netPulse 5.8s linear infinite;animation-delay:var(--pulse-delay,0s)}
-.site-footer.is-visible .net-pulse.is-active{opacity:.95;stroke-width:2;filter:drop-shadow(0 0 4px var(--accent))}
-@keyframes netPulse{from{stroke-dashoffset:252}to{stroke-dashoffset:0}}
-.net-node{fill:var(--bg);stroke:var(--line);stroke-width:1.35;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .4s ease,stroke .28s ease,fill .28s ease,transform .28s cubic-bezier(.22,1,.36,1),filter .28s ease}
-.site-footer.is-visible .net-node{opacity:1;transition-delay:var(--node-delay,0ms),0ms,0ms,0ms,0ms}
-.net-node.is-active{stroke:var(--accent);fill:var(--accent);transform:scale(1.42);filter:drop-shadow(0 0 5px var(--accent))}
-.foot-reveal{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--stagger,0) * 90ms)}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:30px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--line) 75%,transparent);color:var(--muted);font:400 12px/1.4 ui-monospace,SFMono-Regular,monospace}
+.foot-top{display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:2px 0;color:var(--muted);font:400 12px/1.3 ui-monospace,SFMono-Regular,monospace;transition:color .25s ease}
+.foot-top svg{transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.foot-top:hover,.foot-top:focus-visible{color:var(--accent)}
+.foot-top:hover svg{transform:translateY(-2px)}
+.net-path{fill:none;stroke:var(--line);stroke-opacity:.65;stroke-width:1;stroke-linecap:round;transition:stroke .35s ease,stroke-opacity .35s ease,stroke-width .35s ease,filter .35s ease,stroke-dashoffset .95s cubic-bezier(.22,1,.36,1)}
+.net-path.is-active{stroke:var(--accent);stroke-opacity:.92;stroke-width:1.35;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--accent) 45%,transparent))}
+.net-pulse{fill:none;stroke:var(--accent);stroke-width:1.25;stroke-linecap:round;stroke-dasharray:10 340;opacity:0;transition:opacity .45s ease,stroke-width .3s ease}
+.site-footer.is-visible .net-pulse{opacity:.32;animation:netPulse 8.5s linear infinite;animation-delay:var(--pulse-delay,0s)}
+.site-footer.is-visible .net-pulse.is-active{opacity:.85;stroke-width:1.6;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--accent) 50%,transparent))}
+@keyframes netPulse{from{stroke-dashoffset:350}to{stroke-dashoffset:0}}
+.net-node{fill:var(--bg);stroke:var(--muted);stroke-opacity:.6;stroke-width:1.15;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .5s ease,stroke .3s ease,stroke-opacity .3s ease,fill .3s ease,transform .3s cubic-bezier(.22,1,.36,1),filter .3s ease}
+.site-footer.is-visible .net-node{opacity:1;transition-delay:var(--node-delay,0ms),0ms,0ms,0ms,0ms,0ms}
+.net-node.is-active{stroke:var(--accent);stroke-opacity:1;fill:var(--accent);transform:scale(1.32);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--accent) 55%,transparent))}
+.foot-reveal{opacity:0;transform:translateY(10px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--stagger,0) * 110ms)}
 .site-footer.is-visible .foot-reveal{opacity:1;transform:none}
-@media(max-width:860px){.foot-grid{column-gap:36px}}
+@media(max-width:860px){.foot-grid{column-gap:42px}}
 @media(max-width:740px){
-  .site-footer{padding:40px 0 28px}
+  .site-footer{padding:38px 0 26px}
   .foot-svg{display:none}
-  .foot-grid{grid-template-columns:1fr;gap:28px}
-  .foot-list{border-left:1px solid var(--line);padding-left:14px;gap:6px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .foot-list{border-left:1px solid var(--line);padding-left:14px;gap:4px}
   .foot-node-link{position:relative}
-  .foot-node-link::before{content:"";position:absolute;left:-17.5px;top:50%;width:6px;height:6px;border-radius:50%;background:var(--bg);border:1.3px solid var(--line);transform:translateY(-50%);transition:border-color .2s ease,background-color .2s ease}
+  .foot-node-link::before{content:"";position:absolute;left:-17.5px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--bg);border:1.15px solid var(--muted);transform:translateY(-50%);transition:border-color .25s ease,background-color .25s ease}
   .foot-node-link:hover::before,.foot-node-link:focus-visible::before{border-color:var(--accent);background:var(--accent)}
-  .foot-bottom{margin-top:28px}
+  .foot-bottom{margin-top:24px}
 }
 @media(prefers-reduced-motion:reduce){
   .foot-reveal{opacity:1!important;transform:none!important;transition:none!important}
@@ -161,10 +156,6 @@ main,footer{position:relative;z-index:2}
       <div class="foot-grid">
         <div class="foot-col foot-reveal" style="--stagger:0">
           <div class="foot-identity" id="foot-identity" data-node="identity">
-            <div class="foot-badge">
-              <span class="foot-status-dot" aria-hidden="true"></span>
-              <span>Portfolio · v2026</span>
-            </div>
             <h2 class="foot-name">Arijeet Singh</h2>
             <p class="foot-tagline">AI, Backend &amp; Distributed Systems.</p>
             <a class="foot-email" href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a>
@@ -204,10 +195,10 @@ main,footer{position:relative;z-index:2}
         <div class="foot-col foot-reveal" style="--stagger:2">
           <h3 class="foot-label">Developer Profiles</h3>
           <ul class="foot-list foot-profile-list">
-            <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github"><span>GitHub</span><span class="foot-handle">@notarijeet</span></a></li>
-            <li><a class="foot-node-link" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-profile="leetcode"><span>LeetCode</span><span class="foot-handle">notarijeet_09</span></a></li>
-            <li><a class="foot-node-link" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-profile="codeforces"><span>Codeforces</span><span class="foot-handle">notarijeet09</span></a></li>
-            <li><a class="foot-node-link" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-profile="codechef"><span>CodeChef</span><span class="foot-handle">notarijeets_12</span></a></li>
+            <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github">GitHub</a></li>
+            <li><a class="foot-node-link" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-profile="leetcode">LeetCode</a></li>
+            <li><a class="foot-node-link" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-profile="codeforces">Codeforces</a></li>
+            <li><a class="foot-node-link" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-profile="codechef">CodeChef</a></li>
           </ul>
         </div>
       </div>
@@ -307,7 +298,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
   }
 
   function curvePath(x1,y1,x2,y2){
-    const dx=(x2-x1)*0.52;
+    const dx=(x2-x1)*0.58;
     return `M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${(x1+dx).toFixed(1)} ${y1.toFixed(1)}, ${(x2-dx).toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}`;
   }
 
@@ -315,7 +306,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     const d=curvePath(x1,y1,x2,y2);
     const path=makeEl('path',{class:'net-path',d,'data-from':fromKey,'data-to':toKey});
     const pulse=makeEl('path',{class:'net-pulse',d,'data-from':fromKey,'data-to':toKey});
-    pulse.style.setProperty('--pulse-delay',((index%6)*-0.95).toFixed(2)+'s');
+    pulse.style.setProperty('--pulse-delay',((index%5)*-1.7).toFixed(2)+'s');
 
     svg.appendChild(path);
     svg.appendChild(pulse);
@@ -334,8 +325,8 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     pathElements.push(path);
     pulseElements.push(pulse);
 
-    const endNode=makeEl('circle',{class:'net-node',cx:x2.toFixed(1),cy:y2.toFixed(1),r:'2.8','data-from':fromKey,'data-to':toKey});
-    endNode.style.setProperty('--node-delay',(index*55+180)+'ms');
+    const endNode=makeEl('circle',{class:'net-node',cx:x2.toFixed(1),cy:y2.toFixed(1),r:'2.3','data-from':fromKey,'data-to':toKey});
+    endNode.style.setProperty('--node-delay',(index*60+180)+'ms');
     svg.appendChild(endNode);
     nodeElements.push(endNode);
   }
@@ -353,24 +344,28 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
 
     const idRect=identity.getBoundingClientRect();
     const idOutX=idRect.right-stageRect.left;
-    const idOutY=idRect.top-stageRect.top+idRect.height*0.5;
-
-    const startNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:idOutY.toFixed(1),r:'3.3','data-from':'identity','data-to':'identity'});
-    startNode.style.setProperty('--node-delay','60ms');
-    svg.appendChild(startNode);
-    nodeElements.push(startNode);
+    const idCenterY=idRect.top-stageRect.top+idRect.height*0.5;
 
     const navEls=Array.from(stage.querySelectorAll('[data-nav]'));
     const profileEls=new Map(Array.from(stage.querySelectorAll('[data-profile]')).map(el=>[el.dataset.profile,el]));
+    const fanSpan=Math.min(36,Math.max(16,idRect.height*0.34));
 
     let idx=0;
-    for(const navEl of navEls){
+    navEls.forEach((navEl,i)=>{
       const navKey=navEl.dataset.nav;
       const r=navEl.getBoundingClientRect();
-      const inX=r.left-stageRect.left-9;
+      const inX=r.left-stageRect.left-10;
       const midY=r.top-stageRect.top+r.height*0.5;
-      addConnection('identity','nav:'+navKey,idOutX,idOutY,inX,midY,idx++,revealed);
-    }
+      const t=navEls.length>1?(i/(navEls.length-1)-0.5):0;
+      const origY=idCenterY+t*fanSpan;
+
+      const origNode=makeEl('circle',{class:'net-node',cx:idOutX.toFixed(1),cy:origY.toFixed(1),r:'2.1','data-from':'identity','data-to':'nav:'+navKey});
+      origNode.style.setProperty('--node-delay',(i*45+60)+'ms');
+      svg.appendChild(origNode);
+      nodeElements.push(origNode);
+
+      addConnection('identity','nav:'+navKey,idOutX,origY,inX,midY,idx++,revealed);
+    });
 
     for(const navEl of navEls){
       const navKey=navEl.dataset.nav;
@@ -378,11 +373,11 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
       if(!targets)continue;
 
       const r=navEl.getBoundingClientRect();
-      const outX=r.right-stageRect.left+9;
+      const outX=r.right-stageRect.left+10;
       const midY=r.top-stageRect.top+r.height*0.5;
 
-      const outNode=makeEl('circle',{class:'net-node',cx:outX.toFixed(1),cy:midY.toFixed(1),r:'2.8','data-from':'nav:'+navKey,'data-to':'nav:'+navKey});
-      outNode.style.setProperty('--node-delay',(idx*55+120)+'ms');
+      const outNode=makeEl('circle',{class:'net-node',cx:outX.toFixed(1),cy:midY.toFixed(1),r:'2.3','data-from':'nav:'+navKey,'data-to':'nav:'+navKey});
+      outNode.style.setProperty('--node-delay',(idx*60+120)+'ms');
       svg.appendChild(outNode);
       nodeElements.push(outNode);
 
@@ -390,7 +385,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
         const profEl=profileEls.get(profKey);
         if(!profEl)continue;
         const pr=profEl.getBoundingClientRect();
-        const inX=pr.left-stageRect.left-9;
+        const inX=pr.left-stageRect.left-10;
         const profY=pr.top-stageRect.top+pr.height*0.5;
         addConnection('nav:'+navKey,'profile:'+profKey,outX,midY,inX,profY,idx++,revealed);
       }
