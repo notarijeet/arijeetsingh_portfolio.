@@ -7,7 +7,7 @@
 :root{--bg:#f8f7f4;--ink:#282927;--muted:#62615d;--line:#dfdcd6;--accent:#82603c;--panel:#efede7;color-scheme:light}
 [data-theme=dark]{--bg:#10100f;--ink:#e8e6e1;--muted:#aaa8a3;--line:#2d2c29;--accent:#d1b18a;--panel:#1b1a18;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background .2s,color .2s}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button{font:inherit;cursor:pointer}.shell{max-width:790px;margin:0 auto;padding:0 28px}.top{position:sticky;top:0;background:var(--bg);z-index:5}.top .shell{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px}.brand{font:600 14px/1.3 ui-monospace,SFMono-Regular,monospace;color:var(--ink);letter-spacing:-.3px}.brand span{color:var(--accent)}.nav{display:flex;gap:20px;align-items:center;font-size:13px;color:var(--muted);margin-left:0}.nav a:hover{color:var(--ink)}.headercontrols{display:flex;gap:8px;margin-left:auto}.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:5px;padding:3px 8px;font-size:12px;line-height:1.5}.theme:hover{color:var(--ink)}.menu{display:none}
-.hero{padding:74px 0 60px}.introhead{display:flex;gap:19px;align-items:center;margin-bottom:31px}.portrait{width:70px;height:82px;object-fit:cover;object-position:center 23%;border-radius:6px;filter:saturate(.8);border:1px solid var(--line);flex:none}.hero h1{font-weight:650;font-size:30px;letter-spacing:-1.25px;line-height:1.2;margin:0 0 5px}.role{color:var(--muted);font-size:14px;margin:0}.hero .intro{color:var(--muted);font-size:16px;line-height:1.9;margin:0 0 14px;max-width:100%}.hero strong,.project strong{color:var(--ink);font-weight:620}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}.links a,.projectlink,.contact a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted);color:var(--ink)}.links a:hover,.projectlink:hover,.contact a:hover{color:var(--accent)}
+.hero{padding:74px 0 60px}.introhead{display:flex;gap:19px;align-items:center;margin-bottom:31px}.portrait{width:78px;height:78px;object-fit:cover;object-position:center;border-radius:8px;border:1px solid var(--line);flex:none}.hero h1{font-weight:650;font-size:30px;letter-spacing:-1.25px;line-height:1.2;margin:0 0 5px}.role{color:var(--muted);font-size:14px;margin:0}.hero .intro{color:var(--muted);font-size:16px;line-height:1.9;margin:0 0 14px;max-width:100%}.hero strong,.project strong{color:var(--ink);font-weight:620}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}.links a,.projectlink,.contact a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--muted);color:var(--ink)}.links a:hover,.projectlink:hover,.contact a:hover{color:var(--accent)}
 section{padding-bottom:48px}.heading{margin:0 0 19px;display:flex;align-items:center;gap:15px}.heading h2{margin:0;font-size:13px;font-weight:620;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.heading::after{content:"";height:1px;background:var(--line);flex:1}.heading span{display:none}h3{font-size:18px;font-weight:590;letter-spacing:-.25px;margin:0;line-height:1.5}.experience{display:grid;grid-template-columns:1fr auto;gap:10px 20px}.experience p,.edu p{color:var(--muted);margin:6px 0;font-size:15px}.date{font-size:13px;color:var(--muted);white-space:nowrap;padding-top:4px}.projectgrid{display:block}.project{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}.project:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}.ptype{color:var(--muted);font-size:12px;line-height:1.6;font-family:ui-monospace,monospace}.project h3{margin:4px 0 3px;font-size:19px}.project p{color:var(--muted);font-size:15px;margin:8px 0}.project ul{margin:9px 0 12px;padding-left:20px;color:var(--muted);font-size:15px}.project li{padding:1px 0}.tags{display:flex;gap:8px 10px;flex-wrap:wrap;margin:9px 0 0;color:var(--muted)}.tag{font-size:12px;border:1px solid var(--line);padding:1px 7px;border-radius:4px;white-space:nowrap}.projectlink{display:inline-block;font-size:13px;margin:9px 0 0}.hack{display:block}.event{display:flex;justify-content:space-between;align-items:start;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.event:first-child{padding-top:0}.event:last-child{border-bottom:0;padding-bottom:0}.event h3{font-size:16px}.event p{font-size:14px;color:var(--muted);margin:2px 0}.result{font-size:13px;color:var(--accent);white-space:nowrap;margin-top:3px}.skills{display:grid;grid-template-columns:1fr 1fr;gap:20px 25px}.skills h3{font-size:14px;color:var(--ink)}.skills .tag{border:0;padding:0;background:none;font-size:14px}.skills .tag:not(:last-child)::after{content:" ·";color:var(--accent)}.skills .tags{gap:3px 8px;margin:4px 0 0}.edu{display:flex;justify-content:space-between;gap:16px}.edu h3{font-size:17px}.contact p{color:var(--muted);margin:0 0 13px;font-size:15px}.contact h2{font-size:18px;margin:0 0 7px}.contact .btn{font-size:14px}.foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding-top:18px;padding-bottom:25px}
 @media(max-width:740px){.shell{padding:0 22px}.top .shell{min-height:58px;flex-wrap:wrap}.nav{display:none;order:3;width:100%;padding:0 0 13px;flex-wrap:wrap;gap:12px 18px}.nav.open{display:flex}.menu{display:block}.hero{padding:48px 0 40px}.hero h1{font-size:27px}.introhead{margin-bottom:24px}.hero .intro{font-size:15px}.skills{grid-template-columns:1fr}.event{flex-wrap:wrap;gap:4px}.result{white-space:normal}.edu{display:block}.experience{grid-template-columns:1fr}.date{padding:0}.heading{margin-bottom:16px}section{padding-bottom:37px}.project p,.project ul,.experience p,.edu p{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
@@ -36,9 +36,9 @@ main,footer{position:relative;z-index:2}
   .nav a:last-child{border-bottom:0}
 }
 
-.portrait-motion{display:block;width:70px;height:82px;flex:none;perspective:330px;position:relative}
-.portrait-motion .portrait{display:block;transform:translate3d(var(--px,0px),var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotateZ(var(--rz,0deg)) scale(var(--scale,1));transform-origin:center;transition:transform .25s cubic-bezier(.2,.65,.3,1),box-shadow .25s;will-change:transform}
-@media(hover:hover) and (pointer:fine){.portrait-motion:hover .portrait{--scale:1.12;box-shadow:0 10px 22px #0004;transition:transform .12s ease-out,box-shadow .25s}}
+.portrait-motion{display:block;width:78px;height:78px;flex:none;perspective:330px;position:relative}
+.portrait-motion .portrait{display:block;position:relative;z-index:1;transform:translate3d(var(--px,0px),var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotateZ(var(--rz,0deg)) scale(var(--scale,1));transform-origin:center;transition:transform .25s cubic-bezier(.2,.65,.3,1),box-shadow .25s,border-color .25s;will-change:transform}
+@media(hover:hover) and (pointer:fine){.portrait-motion:hover .portrait{--scale:1.12;box-shadow:0 10px 22px #0004;transition:transform .12s ease-out,box-shadow .25s,border-color .25s}}
 @media(prefers-reduced-motion:reduce){.portrait-motion .portrait,.portrait-motion:hover .portrait{transform:none;transition:none;box-shadow:none}}
 
 .scroll-progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:20;pointer-events:none}
@@ -140,21 +140,82 @@ main,footer{position:relative;z-index:2}
   .net-node{opacity:1!important;animation:none!important;transition:none!important}
   .foot-social,.foot-top,.foot-top svg,.foot-node-link{transition:none!important;transform:none!important}
 }
+[data-theme=dark]{--glow:#dc2626;--glow-hi:#ef4444;--glow-soft:rgba(220,38,38,.26);--glow-mid:rgba(220,38,38,.42)}
+[data-theme=dark] body{background-image:radial-gradient(640px 360px at 50% 96px,rgba(200,30,40,.085),transparent 72%)}
+[data-theme=dark] .top{border-bottom-color:color-mix(in srgb,var(--line) 82%,var(--glow-soft));box-shadow:0 1px 18px rgba(220,38,38,.06)}
+[data-theme=dark] .scroll-progress{background:linear-gradient(90deg,var(--accent),var(--glow-hi));box-shadow:0 0 10px rgba(220,38,38,.65),0 0 3px rgba(239,68,68,.55)}
+[data-theme=dark] .portrait-motion::before{content:"";position:absolute;inset:-12px;border-radius:18px;background:radial-gradient(circle,rgba(220,38,38,.36) 0%,rgba(185,28,28,.12) 48%,transparent 74%);filter:blur(10px);z-index:0;pointer-events:none;opacity:.85;transition:opacity .28s ease,transform .28s ease}
+[data-theme=dark] .portrait{border-color:rgba(220,38,38,.48);box-shadow:0 0 18px var(--glow-soft),0 0 5px rgba(239,68,68,.2),inset 0 0 10px rgba(220,38,38,.12)}
+@media(hover:hover) and (pointer:fine){
+  [data-theme=dark] .portrait-motion:hover::before{opacity:1;transform:scale(1.12)}
+  [data-theme=dark] .portrait-motion:hover .portrait{border-color:rgba(239,68,68,.75);box-shadow:0 10px 24px #0008,0 0 26px var(--glow-mid),0 0 8px rgba(239,68,68,.28)}
+}
+[data-theme=dark] .heading::after{background:linear-gradient(90deg,rgba(220,38,38,.35),var(--line) 28%,var(--line))}
+[data-theme=dark] .nav a::after{box-shadow:0 0 8px rgba(220,38,38,.45)}
+[data-theme=dark] .theme:hover{border-color:rgba(239,68,68,.6);box-shadow:0 0 12px rgba(220,38,38,.22)}
+[data-theme=dark] .links a,[data-theme=dark] .projectlink,[data-theme=dark] .contact a,[data-theme=dark] .foot-email{transition:color .18s,text-decoration-color .18s,text-shadow .18s}
+[data-theme=dark] .links a:hover,[data-theme=dark] .projectlink:hover,[data-theme=dark] .contact a:hover,[data-theme=dark] .foot-email:hover{text-decoration-color:rgba(239,68,68,.65);text-shadow:0 0 10px rgba(220,38,38,.36)}
+[data-theme=dark] .project .tag{transition:border-color .2s,box-shadow .2s,color .2s}
+[data-theme=dark] .project:hover .tag{border-color:rgba(220,38,38,.3)}
+[data-theme=dark] .project .tag:hover{border-color:rgba(239,68,68,.55);color:var(--ink);box-shadow:0 0 10px rgba(220,38,38,.18)}
+[data-theme=dark] #snowfall i:nth-child(6n){background:#f87171;box-shadow:0 0 7px 1px rgba(220,38,38,.6);opacity:calc(var(--opacity) * 1.15)}
+[data-theme=dark] .site-footer{border-top-color:rgba(220,38,38,.24);box-shadow:inset 0 14px 28px -22px rgba(220,38,38,.22)}
+[data-theme=dark] .foot-identity{border-color:color-mix(in srgb,var(--line) 85%,rgba(220,38,38,.34));box-shadow:0 0 22px -6px rgba(220,38,38,.16);transition:border-color .35s ease,background-color .35s ease,box-shadow .35s ease}
+[data-theme=dark] .foot-identity.is-active{border-color:rgba(239,68,68,.58);box-shadow:0 0 24px -4px rgba(220,38,38,.3)}
+[data-theme=dark] .foot-social:hover,[data-theme=dark] .foot-social:focus-visible{border-color:rgba(239,68,68,.65);box-shadow:0 0 12px rgba(220,38,38,.28)}
+[data-theme=dark] .net-pulse{stroke:var(--glow-hi);filter:drop-shadow(0 0 3px rgba(220,38,38,.55))}
+[data-theme=dark] .site-footer.is-visible .net-pulse.is-active{stroke:#f87171;filter:drop-shadow(0 0 5px rgba(239,68,68,.75))}
+[data-theme=dark] .net-path.is-active{stroke:color-mix(in srgb,var(--accent) 55%,var(--glow-hi));filter:drop-shadow(0 0 4px rgba(220,38,38,.45))}
+[data-theme=dark] .net-node.is-active{stroke:var(--glow-hi);fill:var(--glow-hi);filter:drop-shadow(0 0 5px rgba(239,68,68,.7))}
+@media(max-width:640px){[data-theme=dark] .site-footer.is-visible .net-node.is-pulse-node{animation-name:mobileNodeGlowDark}}
+@keyframes mobileNodeGlowDark{0%,100%,18%{stroke:var(--muted);stroke-opacity:.6;fill:var(--bg)}8%{stroke:#ef4444;stroke-opacity:1;fill:#ef4444;filter:drop-shadow(0 0 5px rgba(239,68,68,.75))}}
+@media(prefers-reduced-motion:reduce){
+  [data-theme=dark] .portrait-motion::before{transition:none!important;transform:none!important}
+  [data-theme=dark] .site-footer.is-visible .net-node.is-pulse-node{animation:none!important}
+}
+.hover-card{position:fixed;left:0;top:0;z-index:60;width:min(346px,calc(100vw - 24px));padding:12px;border-radius:14px;display:flex;gap:13px;align-items:stretch;background:var(--bg);border:1px solid var(--line);box-shadow:0 14px 34px -8px rgba(40,41,39,.16),0 4px 12px rgba(40,41,39,.07);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px) scale(.94);filter:blur(4px);transform-origin:center bottom;transition:opacity .17s ease,transform .18s cubic-bezier(.4,0,1,1),filter .16s ease,visibility 0s linear .18s;will-change:transform,opacity,filter}
+.hover-card[data-place="bottom"]{transform:translateY(-8px) scale(.94);transform-origin:center top}
+.hover-card.is-open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1);filter:blur(0);transition:opacity .23s cubic-bezier(.22,1,.36,1),transform .25s cubic-bezier(.22,1,.36,1),filter .22s ease,visibility 0s}
+.hover-card::after{content:"";position:absolute;left:0;right:0;height:12px;top:100%}
+.hover-card[data-place="bottom"]::after{top:auto;bottom:100%}
+.hc-media{width:90px;min-height:112px;border-radius:10px;overflow:hidden;position:relative;flex:none;background:var(--panel);border:1px solid var(--line)}
+.hc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(16,16,15,.55) 100%);pointer-events:none}
+.hc-avatar{width:100%;height:100%;object-fit:cover;display:block}
+.hc-badge{position:absolute;left:6px;bottom:6px;z-index:1;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:rgba(16,16,15,.82);color:#f5f5f2;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+.hc-body{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:5px}
+.hc-head{display:flex;flex-direction:column;gap:1px;min-width:0}
+.hc-title-row{display:flex;align-items:center;gap:6px;min-width:0}
+.hc-title{font-size:14px;font-weight:650;line-height:1.25;color:var(--ink);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hc-pill{font:500 10px/1 ui-monospace,SFMono-Regular,monospace;padding:2px 6px;border-radius:999px;border:1px solid var(--line);color:var(--accent);background:color-mix(in srgb,var(--panel) 70%,transparent);flex:none}
+.hc-handle{font:400 12px/1.35 ui-monospace,SFMono-Regular,monospace;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hc-bio{margin:1px 0 0;font-size:12.5px;line-height:1.42;color:var(--ink);opacity:.88;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hc-domain{font:400 11.5px/1.3 ui-monospace,SFMono-Regular,monospace;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hc-stats{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin-top:2px;font-size:12px;color:var(--muted)}
+.hc-stat strong{color:var(--ink);font-weight:640;margin-right:3px}
+[data-theme=dark] .hover-card{background:#141312;border-color:rgba(220,38,38,.42);box-shadow:0 20px 42px -10px rgba(0,0,0,.82),0 0 24px -6px rgba(220,38,38,.34),inset 0 1px 0 rgba(255,255,255,.04)}
+[data-theme=dark] .hc-media{border-color:rgba(220,38,38,.35)}
+[data-theme=dark] .hc-pill{border-color:rgba(220,38,38,.36);background:rgba(220,38,38,.12);color:#fca5a5}
+[data-theme=dark] .hc-badge{border-color:rgba(239,68,68,.45);box-shadow:0 0 10px rgba(220,38,38,.32)}
+@media(hover:none),(pointer:coarse){.hover-card{display:none!important}}
+@media(prefers-reduced-motion:reduce){
+  .hover-card,.hover-card.is-open{transform:none!important;filter:none!important;transition:opacity .12s ease,visibility 0s!important}
+  .hover-card:not(.is-open){transition:opacity .12s ease,visibility 0s linear .12s!important}
+}
 </style>
 </head>
 <body><div class="scroll-progress" aria-hidden="true"></div><div id="snowfall" aria-hidden="true"></div><header class="top"><div class="shell"><nav class="nav" id="nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#hackathons">Hackathons</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><div class="headercontrols"><button class="theme menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button><button class="theme" id="theme" aria-label="Switch color theme">Light</button></div></div></header>
 <main class="shell" id="home">
 <div class="hero">
-<div class="introhead"><span class="portrait-motion"><img class="portrait" src="portrait.webp" alt="Professional photograph of Arijeet Singh"></span><div><h1>Arijeet Singh</h1><p class="role">Backend systems · AI · Software engineering</p></div></div>
+<div class="introhead"><span class="portrait-motion"><img class="portrait" src="portrait.webp" alt="Avatar of Arijeet Singh"></span><div><h1>Arijeet Singh</h1><p class="role">Backend systems · AI · Software engineering</p></div></div>
 <p class="intro">I'm a second-year engineering undergraduate interested in AI, backend engineering and distributed systems. I like building software and exploring the engineering behind reliable, scalable applications.</p>
 <p class="intro">I spend my time working on real-world projects, experimenting with AI agents, and solving problems through hackathons and competitive programming.</p>
-<div class="links"><a href="https://github.com/notarijeet" target="_blank" rel="noopener">GitHub</a><a href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener">LeetCode</a><a href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener">Codeforces</a><a href="mailto:sssarijeet@gmail.com">Email</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
+<div class="links"><a href="https://github.com/notarijeet" target="_blank" rel="noopener" data-card="github">GitHub</a><a href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-card="leetcode">LeetCode</a><a href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-card="codeforces">Codeforces</a><a href="mailto:sssarijeet@gmail.com" data-card="email">Email</a><a href="resume.pdf" target="_blank" rel="noopener" data-card="resume">Resume</a></div></div>
 <section id="experience"><div class="heading"><h2>Experience</h2></div><div class="experience"><div><h3>Full Stack Developer Intern</h3><p><strong>Qveto Technologies</strong> · Indore, India</p><p>Building and maintaining responsive web interfaces with React.js and JavaScript, and collaborating on features and fixes for production web applications.</p></div><div class="date">Oct 2026 – Present</div></div><div class="experience freelance"><div><h3>Software Developer</h3><p><strong>Freelance</strong> · Remote</p><p>Successfully delivered end-to-end web projects for two clients, managing requirements, design, implementation and deployment.</p></div><div class="date">Jan 2026 – Present</div></div></section>
 <section id="projects"><div class="heading"><h2>PROJECTS</h2></div>
 <div class="projectgrid"><article class="project"><span class="ptype">SIH26262 · Compliance platform</span><h3>ARGUS</h3><p>AICTE approval and compliance prototype, designed to track statutory approval workflows.</p><ul><li>Role-based access across six user roles.</li><li>Deadline and document-expiry alerts with idempotent evaluation.</li><li>Append-only audit history; 24 passing backend tests.</li></ul><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div><a href="https://github.com/notarijeet/ARGUS" target="_blank" rel="noopener" class="projectlink">View repository</a></article>
 <article class="project"><span class="ptype">Synapse AI · Civic technology</span><h3>Hotspot 311</h3><p>Team project using NYC 311 service-request data to identify complaint hotspots and support resolution workflows.</p><ul><li>Interactive maps and complaint analytics.</li><li>REST API filters, pagination and search.</li><li>Case assignment, resolution tracking and audit history.</li></ul><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span></div><a href="https://github.com/AlfinTG/Hotspot-311" target="_blank" rel="noopener" class="projectlink">View repository</a></article></div></section>
 <section id="hackathons"><div class="heading"><h2>Hackathons</h2></div><div class="hack"><div class="event"><div><h3>Synapse AI</h3><p>Major League Hacking (MLH) · Hotspot 311</p></div><div class="result">Top 5 / 50+ teams</div></div></div></section>
-<section id="github-activity"><div class="heading"><h2>GitHub activity</h2></div><div class="activity-top"><p id="activity-status" role="status">Loading public contribution history…</p><a href="https://github.com/notarijeet" target="_blank" rel="noopener">View profile</a></div><div id="activity-area" hidden><div class="activity-scroll"><div class="activity-calendar" id="activity-calendar"><span></span><div id="activity-months" class="activity-months" aria-hidden="true"></div><div class="activity-weekdays" aria-hidden="true"><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span></div><div id="activity-grid" class="activity-grid" role="img" aria-label="Daily public GitHub contribution heatmap"></div></div></div><div class="activity-info"><span id="activity-detail">Public contribution activity · last 12 months</span><div class="activity-legend" aria-label="Contribution intensity: less to more">Less<span class="legend-box" data-level="0"></span><span class="legend-box" data-level="1"></span><span class="legend-box" data-level="2"></span><span class="legend-box" data-level="3"></span><span class="legend-box" data-level="4"></span>More</div></div></div></section><section id="programming"><div class="heading"><h2>Competitive programming</h2></div><div class="event"><div><h3>LeetCode</h3><p>300+ problems solved · peak rating of 1400</p></div><a class="projectlink" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener">Profile</a></div><div class="event"><div><h3>Codeforces</h3><p>Rating: 673 · Newbie</p></div><a class="projectlink" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener">Profile</a></div><div class="event"><div><h3>CodeChef</h3><p>Rating: 1109 · peak rating of 1166 · 1★</p></div><a class="projectlink" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener">Profile</a></div></section><section id="skills"><div class="heading"><h2>Technical skills</h2></div><div class="skills">
+<section id="github-activity"><div class="heading"><h2>GitHub activity</h2></div><div class="activity-top"><p id="activity-status" role="status">Loading public contribution history…</p><a href="https://github.com/notarijeet" target="_blank" rel="noopener" data-card="github">View profile</a></div><div id="activity-area" hidden><div class="activity-scroll"><div class="activity-calendar" id="activity-calendar"><span></span><div id="activity-months" class="activity-months" aria-hidden="true"></div><div class="activity-weekdays" aria-hidden="true"><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span></div><div id="activity-grid" class="activity-grid" role="img" aria-label="Daily public GitHub contribution heatmap"></div></div></div><div class="activity-info"><span id="activity-detail">Public contribution activity · last 12 months</span><div class="activity-legend" aria-label="Contribution intensity: less to more">Less<span class="legend-box" data-level="0"></span><span class="legend-box" data-level="1"></span><span class="legend-box" data-level="2"></span><span class="legend-box" data-level="3"></span><span class="legend-box" data-level="4"></span>More</div></div></div></section><section id="programming"><div class="heading"><h2>Competitive programming</h2></div><div class="event"><div><h3>LeetCode</h3><p>300+ problems solved · peak rating of 1400</p></div><a class="projectlink" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-card="leetcode">Profile</a></div><div class="event"><div><h3>Codeforces</h3><p>Rating: 673 · Newbie</p></div><a class="projectlink" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-card="codeforces">Profile</a></div><div class="event"><div><h3>CodeChef</h3><p>Rating: 1109 · peak rating of 1166 · 1★</p></div><a class="projectlink" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-card="codechef">Profile</a></div></section><section id="skills"><div class="heading"><h2>Technical skills</h2></div><div class="skills">
 <div><h3>Languages</h3><div class="tags"><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Python</span></div></div>
 <div><h3>Backend</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">FastAPI</span><span class="tag">Redis</span><span class="tag">BullMQ</span><span class="tag">REST APIs</span></div></div>
 <div><h3>Frontend</h3><div class="tags"><span class="tag">React.js</span><span class="tag">Next.js</span><span class="tag">Tailwind CSS</span><span class="tag">GSAP</span></div></div>
@@ -163,7 +224,7 @@ main,footer{position:relative;z-index:2}
 <div><h3>DevOps &amp; tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">AWS EC2</span><span class="tag">CI/CD</span></div></div>
 </div></section>
 <section id="education"><div class="heading"><h2>Education</h2></div><div class="edu"><div><h3>B.Tech · Electronics and Communication Engineering</h3><p>Acropolis Institute of Technology &amp; Research · RGPV, Indore</p></div><div class="date">Expected 2029</div></div></section>
-<section id="contact"><div class="heading"><h2>Contact</h2></div><div class="contact"><p>Interested in backend engineering, AI or software projects? Feel free to reach out.</p><a href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a></div></section>
+<section id="contact"><div class="heading"><h2>Contact</h2></div><div class="contact"><p>Interested in backend engineering, AI or software projects? Feel free to reach out.</p><a href="mailto:sssarijeet@gmail.com" data-card="email">sssarijeet@gmail.com</a></div></section>
 </main><footer class="site-footer" id="site-footer">
   <div class="foot-shell">
     <div class="foot-stage" id="foot-stage">
@@ -171,21 +232,21 @@ main,footer{position:relative;z-index:2}
       <div class="foot-grid">
         <div class="foot-col foot-col-identity foot-reveal" style="--stagger:0">
           <div class="foot-identity" id="foot-identity" data-node="identity">
-            <a class="foot-email" href="mailto:sssarijeet@gmail.com">sssarijeet@gmail.com</a>
+            <a class="foot-email" href="mailto:sssarijeet@gmail.com" data-card="email">sssarijeet@gmail.com</a>
             <div class="foot-socials" aria-label="Social and developer links">
-              <a class="foot-social" href="https://github.com/notarijeet" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <a class="foot-social" href="https://github.com/notarijeet" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" data-card="github">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
               </a>
-              <a class="foot-social" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode">
+              <a class="foot-social" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode" data-card="leetcode">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 4.5-7 7 7 7"/><path d="M12 19.5h5.5a2 2 0 0 0 1.4-3.4l-2.9-2.9"/><path d="M14.5 9.5h4"/></svg>
               </a>
-              <a class="foot-social" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" aria-label="Codeforces" title="Codeforces">
+              <a class="foot-social" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" aria-label="Codeforces" title="Codeforces" data-card="codeforces">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="3.5" height="9" rx="1"/><rect x="10.25" y="5" width="3.5" height="14" rx="1"/><rect x="16.5" y="13" width="3.5" height="6" rx="1"/></svg>
               </a>
-              <a class="foot-social" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" aria-label="CodeChef" title="CodeChef">
+              <a class="foot-social" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" aria-label="CodeChef" title="CodeChef" data-card="codechef">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg>
               </a>
-              <a class="foot-social" href="mailto:sssarijeet@gmail.com" aria-label="Email" title="Email">
+              <a class="foot-social" href="mailto:sssarijeet@gmail.com" aria-label="Email" title="Email" data-card="email">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
               </a>
             </div>
@@ -208,10 +269,10 @@ main,footer{position:relative;z-index:2}
         <div class="foot-col foot-col-profiles foot-reveal" style="--stagger:2">
           <h3 class="foot-label">Developer Profiles</h3>
           <ul class="foot-list foot-profile-list">
-            <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github">GitHub</a></li>
-            <li><a class="foot-node-link" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-profile="leetcode">LeetCode</a></li>
-            <li><a class="foot-node-link" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-profile="codeforces">Codeforces</a></li>
-            <li><a class="foot-node-link" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-profile="codechef">CodeChef</a></li>
+            <li><a class="foot-node-link" href="https://github.com/notarijeet" target="_blank" rel="noopener" data-profile="github" data-card="github">GitHub</a></li>
+            <li><a class="foot-node-link" href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-profile="leetcode" data-card="leetcode">LeetCode</a></li>
+            <li><a class="foot-node-link" href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-profile="codeforces" data-card="codeforces">Codeforces</a></li>
+            <li><a class="foot-node-link" href="https://www.codechef.com/users/notarijeets_12" target="_blank" rel="noopener" data-profile="codechef" data-card="codechef">CodeChef</a></li>
           </ul>
         </div>
       </div>
@@ -225,6 +286,24 @@ main,footer{position:relative;z-index:2}
     </div>
   </div>
 </footer>
+<div class="hover-card" id="hover-card" role="tooltip" aria-hidden="true" data-place="top">
+  <div class="hc-media">
+    <img class="hc-avatar" src="portrait.webp" alt="">
+    <span class="hc-badge" id="hc-badge" aria-hidden="true"></span>
+  </div>
+  <div class="hc-body">
+    <div class="hc-head">
+      <div class="hc-title-row">
+        <strong class="hc-title" id="hc-title"></strong>
+        <span class="hc-pill" id="hc-pill"></span>
+      </div>
+      <div class="hc-handle" id="hc-handle"></div>
+    </div>
+    <p class="hc-bio" id="hc-bio"></p>
+    <div class="hc-domain" id="hc-domain"></div>
+    <div class="hc-stats" id="hc-stats"></div>
+  </div>
+</div>
 <script>const root=document.documentElement,theme=document.getElementById('theme');function setTheme(v){root.dataset.theme=v;theme.textContent=v==='dark'?'Light':'Dark';try{localStorage.setItem('arijeet-theme',v)}catch(e){}}let saved;try{saved=localStorage.getItem('arijeet-theme')}catch(e){}setTheme(saved==='light'?'light':'dark');theme.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark'));const menu=document.getElementById('menu'),nav=document.getElementById('nav');const mobile=window.matchMedia('(max-width:820px)');function setMenu(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu'}menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});mobile.addEventListener('change',()=>setMenu(false));</script>
 <script>
 (()=>{const layer=document.getElementById('snowfall');const fragment=document.createDocumentFragment();const count=window.matchMedia('(max-width: 740px)').matches?30:65;
@@ -681,5 +760,315 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
       window.scrollTo({top:0,behavior:reducedMotion.matches?'auto':'smooth'});
     });
   }
+})();
+</script>
+<script>
+(() => {
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const BADGE_SHAPES = {
+    github: [['path', { d: 'M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4' }], ['path', { d: 'M9 18c-4.51 2-5-2-7-2' }]],
+    leetcode: [['path', { d: 'm14.5 4.5-7 7 7 7' }], ['path', { d: 'M12 19.5h5.5a2 2 0 0 0 1.4-3.4l-2.9-2.9' }], ['path', { d: 'M14.5 9.5h4' }]],
+    codeforces: [['rect', { x: '4', y: '10', width: '3.5', height: '9', rx: '1' }], ['rect', { x: '10.25', y: '5', width: '3.5', height: '14', rx: '1' }], ['rect', { x: '16.5', y: '13', width: '3.5', height: '6', rx: '1' }]],
+    codechef: [['path', { d: 'm8 8-4 4 4 4' }], ['path', { d: 'm16 8 4 4-4 4' }], ['path', { d: 'm13 5-2 14' }]],
+    email: [['rect', { x: '3', y: '5', width: '18', height: '14', rx: '2' }], ['path', { d: 'm3 7 9 6 9-6' }]],
+    resume: [['path', { d: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z' }], ['path', { d: 'M14 2v6h6' }], ['path', { d: 'M8 13h8' }], ['path', { d: 'M8 17h5' }]]
+  };
+
+  const CARDS = {
+    github: {
+      title: 'Arijeet Singh',
+      pill: 'GitHub',
+      handle: '@notarijeet',
+      bio: 'Backend systems · AI · ARGUS & Hotspot 311.',
+      domain: 'github.com/notarijeet',
+      stats: [{ value: 'ARGUS', label: 'Pinned' }, { value: 'Hotspot 311', label: 'MLH Top 5' }]
+    },
+    leetcode: {
+      title: 'LeetCode',
+      pill: 'DSA',
+      handle: '@notarijeet_09',
+      bio: 'Data structures, algorithms & problem solving.',
+      domain: 'leetcode.com/u/notarijeet_09',
+      stats: [{ value: '300+', label: 'Solved' }, { value: '1,400', label: 'Peak Rating' }]
+    },
+    codeforces: {
+      title: 'Codeforces',
+      pill: 'Contests',
+      handle: '@notarijeet09',
+      bio: 'Competitive programming & timed algorithmic rounds.',
+      domain: 'codeforces.com/profile/notarijeet09',
+      stats: [{ value: '673', label: 'Rating' }, { value: 'Newbie', label: 'Rank' }]
+    },
+    codechef: {
+      title: 'CodeChef',
+      pill: '1\u2605',
+      handle: '@notarijeets_12',
+      bio: 'Rated programming contests & algorithmic practice.',
+      domain: 'codechef.com/users/notarijeets_12',
+      stats: [{ value: '1,109', label: 'Rating' }, { value: '1,166', label: 'Peak' }]
+    },
+    email: {
+      title: 'Arijeet Singh',
+      pill: 'Mail',
+      handle: 'sssarijeet@gmail.com',
+      bio: 'Open to backend engineering, AI & software projects.',
+      domain: 'Indore, India',
+      stats: [{ value: 'mailto:', label: 'Direct' }, { value: 'Fast', label: 'Reply' }]
+    },
+    resume: {
+      title: 'Resume',
+      pill: 'PDF',
+      handle: 'resume.pdf',
+      bio: 'Qveto Technologies Intern · ARGUS (SIH26262) · B.Tech ECE \u201929.',
+      domain: '1-page PDF · 2026',
+      stats: [{ value: '1 Page', label: 'Format' }, { value: 'New Tab', label: 'Preview' }]
+    }
+  };
+
+  let ghStatsPromise = null;
+  let ghResolvedStats = null;
+
+  function loadGitHubStats() {
+    if (ghResolvedStats) return Promise.resolve(ghResolvedStats);
+    if (ghStatsPromise) return ghStatsPromise;
+
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 4000);
+
+    ghStatsPromise = fetch('https://api.github.com/users/notarijeet', {
+      signal: abort.signal,
+      referrerPolicy: 'no-referrer'
+    })
+      .then((res) => {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then((data) => {
+        if (!data || !Number.isInteger(data.public_repos) || !Number.isInteger(data.followers)) {
+          return null;
+        }
+        const stats = [];
+        if (Number.isInteger(data.following)) {
+          stats.push({ value: data.following.toLocaleString('en'), label: 'Following' });
+        }
+        stats.push({ value: data.followers.toLocaleString('en'), label: data.followers === 1 ? 'Follower' : 'Followers' });
+        stats.push({ value: data.public_repos.toLocaleString('en'), label: data.public_repos === 1 ? 'Repo' : 'Repos' });
+        ghResolvedStats = stats;
+        return ghResolvedStats;
+      })
+      .catch(() => null)
+      .finally(() => clearTimeout(timer));
+
+    return ghStatsPromise;
+  }
+
+  function getCardData(key) {
+    const base = CARDS[key];
+    if (!base) return null;
+    if (key === 'github' && ghResolvedStats) {
+      return { ...base, stats: ghResolvedStats };
+    }
+    return base;
+  }
+
+  function createBadgeSvg(key) {
+    const shapes = BADGE_SHAPES[key];
+    if (!shapes) return null;
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', '13');
+    svg.setAttribute('height', '13');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.85');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    for (const [tag, attrs] of shapes) {
+      const el = document.createElementNS(SVG_NS, tag);
+      for (const [attr, val] of Object.entries(attrs)) {
+        el.setAttribute(attr, val);
+      }
+      svg.appendChild(el);
+    }
+    return svg;
+  }
+
+  window.__PROFILE_CARDS__ = Object.freeze({ getCardData, createBadgeSvg, loadGitHubStats });
+})();
+</script>
+<script>
+(() => {
+  const api = window.__PROFILE_CARDS__;
+  const card = document.getElementById('hover-card');
+  const badgeEl = document.getElementById('hc-badge');
+  const titleEl = document.getElementById('hc-title');
+  const pillEl = document.getElementById('hc-pill');
+  const handleEl = document.getElementById('hc-handle');
+  const bioEl = document.getElementById('hc-bio');
+  const domainEl = document.getElementById('hc-domain');
+  const statsEl = document.getElementById('hc-stats');
+  if (!api || !card || !badgeEl || !titleEl || !pillEl || !handleEl || !bioEl || !domainEl || !statsEl) return;
+
+  const hoverCapable = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const triggers = Array.from(document.querySelectorAll('[data-card]'));
+  if (!triggers.length) return;
+
+  for (const el of triggers) {
+    if (el.hasAttribute('title')) el.removeAttribute('title');
+  }
+
+  let activeAnchor = null;
+  let activeKey = '';
+  let openTimer = 0;
+  let closeTimer = 0;
+
+  function clearTimers() {
+    if (openTimer) { clearTimeout(openTimer); openTimer = 0; }
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = 0; }
+  }
+
+  function renderStats(stats) {
+    const frag = document.createDocumentFragment();
+    for (const item of stats) {
+      const span = document.createElement('span');
+      span.className = 'hc-stat';
+      const strong = document.createElement('strong');
+      strong.textContent = item.value;
+      span.appendChild(strong);
+      span.appendChild(document.createTextNode(item.label));
+      frag.appendChild(span);
+    }
+    statsEl.replaceChildren(frag);
+  }
+
+  function populateCard(key) {
+    const data = api.getCardData(key);
+    if (!data) return false;
+    titleEl.textContent = data.title;
+    pillEl.textContent = data.pill;
+    handleEl.textContent = data.handle;
+    bioEl.textContent = data.bio;
+    domainEl.textContent = data.domain;
+    renderStats(data.stats);
+    const svg = api.createBadgeSvg(key);
+    if (svg) badgeEl.replaceChildren(svg);
+    else badgeEl.replaceChildren();
+    return true;
+  }
+
+  function positionCard(anchor) {
+    const rect = anchor.getBoundingClientRect();
+    const cardW = card.offsetWidth || 346;
+    const cardH = card.offsetHeight || 138;
+    const gap = 10;
+    const pad = 12;
+
+    let place = 'top';
+    let top = rect.top - cardH - gap;
+    if (top < pad) {
+      const below = rect.bottom + gap;
+      if (below + cardH <= window.innerHeight - pad || rect.top < window.innerHeight / 2) {
+        place = 'bottom';
+        top = below;
+      }
+    }
+    top = Math.max(pad, Math.min(window.innerHeight - cardH - pad, top));
+
+    let left = rect.left + rect.width / 2 - cardW / 2;
+    left = Math.max(pad, Math.min(window.innerWidth - cardW - pad, left));
+
+    card.dataset.place = place;
+    card.style.left = Math.round(left) + 'px';
+    card.style.top = Math.round(top) + 'px';
+  }
+
+  function openCard(anchor) {
+    const key = anchor.dataset.card;
+    if (!key || !populateCard(key)) return;
+
+    const wasOpen = card.classList.contains('is-open');
+    activeAnchor = anchor;
+    activeKey = key;
+
+    positionCard(anchor);
+    if (!wasOpen) {
+      void card.offsetHeight;
+      card.classList.add('is-open');
+      card.setAttribute('aria-hidden', 'false');
+    }
+
+    if (key === 'github') {
+      api.loadGitHubStats().then((stats) => {
+        if (stats && activeKey === 'github' && activeAnchor && card.classList.contains('is-open')) {
+          renderStats(stats);
+          positionCard(activeAnchor);
+        }
+      });
+    }
+  }
+
+  function closeCardNow() {
+    clearTimers();
+    activeAnchor = null;
+    activeKey = '';
+    card.classList.remove('is-open');
+    card.setAttribute('aria-hidden', 'true');
+  }
+
+  function scheduleOpen(anchor, immediate) {
+    clearTimers();
+    if (immediate || card.classList.contains('is-open')) {
+      openCard(anchor);
+      return;
+    }
+    openTimer = setTimeout(() => {
+      openTimer = 0;
+      openCard(anchor);
+    }, 70);
+  }
+
+  function scheduleClose(delay) {
+    if (openTimer) { clearTimeout(openTimer); openTimer = 0; }
+    if (closeTimer) clearTimeout(closeTimer);
+    closeTimer = setTimeout(() => {
+      closeTimer = 0;
+      closeCardNow();
+    }, delay);
+  }
+
+  for (const el of triggers) {
+    el.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'touch' || !hoverCapable.matches) return;
+      scheduleOpen(el, false);
+    });
+    el.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'touch') return;
+      scheduleClose(120);
+    });
+    el.addEventListener('focusin', () => {
+      if (el.matches(':focus-visible')) scheduleOpen(el, true);
+    });
+    el.addEventListener('focusout', () => {
+      scheduleClose(80);
+    });
+    el.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'touch') closeCardNow();
+    });
+  }
+
+  card.addEventListener('pointerenter', (e) => {
+    if (e.pointerType === 'touch') return;
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = 0; }
+  });
+  card.addEventListener('pointerleave', () => scheduleClose(110));
+
+  window.addEventListener('scroll', closeCardNow, { passive: true });
+  window.addEventListener('resize', () => {
+    if (activeAnchor && card.classList.contains('is-open')) positionCard(activeAnchor);
+  }, { passive: true });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && card.classList.contains('is-open')) closeCardNow();
+  });
 })();
 </script></body></html>
