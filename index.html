@@ -205,7 +205,7 @@ main,footer{position:relative;z-index:2}
 }
 .portfolio-split{max-width:790px;margin:0 auto;padding:0 28px}
 .experience{padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--panel) 32%,transparent);transition:border-color .2s ease,background-color .2s ease}
-.experience.freelance{margin-top:12px;padding-top:16px;border-top:1px solid var(--line)}
+.experience+.experience,.experience.freelance{margin-top:12px;padding-top:16px;border-top:1px solid var(--line)}
 .project{padding:18px 20px;margin-bottom:14px;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--panel) 32%,transparent);transition:border-color .2s ease,background-color .2s ease}
 .project:last-child{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:0}
 .experience:hover,.project:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--panel) 54%,transparent)}
@@ -323,7 +323,7 @@ html.vt-running .ocean-crest{view-transition-name:ocean-crest}
 <div class="links"><a href="https://github.com/notarijeet" target="_blank" rel="noopener" data-card="github">GitHub</a><a href="https://leetcode.com/u/notarijeet_09" target="_blank" rel="noopener" data-card="leetcode">LeetCode</a><a href="https://codeforces.com/profile/notarijeet09" target="_blank" rel="noopener" data-card="codeforces">Codeforces</a><a href="https://x.com/Notarijeet0911" target="_blank" rel="noopener" data-card="x">X</a><a href="https://www.instagram.com/_arijeets/" target="_blank" rel="noopener" data-card="instagram">Instagram</a><a href="https://www.linkedin.com/in/arijeet-singh-1b0477370/" target="_blank" rel="noopener" data-card="linkedin">LinkedIn</a><a href="mailto:sssarijeet@gmail.com" data-card="email">Email</a><a href="resume.pdf" target="_blank" rel="noopener" data-card="resume">Resume</a></div></div>
 </aside>
 <div class="portfolio-stream" id="portfolio-stream" tabindex="-1">
-<section id="experience"><div class="heading"><h2>Experience</h2></div><div class="experience"><div><h3>Full Stack Developer Intern</h3><p><strong>Qveto Technologies</strong> · Indore, India</p><p>Building and maintaining responsive web interfaces with React.js and JavaScript, and collaborating on features and fixes for production web applications.</p></div><div class="date">Oct 2026 – Present</div></div><div class="experience freelance"><div><h3>Software Developer</h3><p><strong>Freelance</strong> · Remote</p><p>Successfully delivered end-to-end web projects for two clients, managing requirements, design, implementation and deployment.</p></div><div class="date">Jan 2026 – Present</div></div></section>
+<section id="experience"><div class="heading"><h2>Experience</h2></div><div class="experience"><div><h3>Open Source Contributor</h3><p><strong>Social Winter of Code (SWOC)</strong> · Remote</p><p>Contributing bug fixes, features, and pull requests to open-source repositories.</p></div><div class="date">Jan 2027 – Present</div></div><div class="experience"><div><h3>Full Stack Developer Intern</h3><p><strong>Qveto Technologies</strong> · Indore, India</p><p>Building and maintaining responsive web interfaces with React.js and JavaScript, and collaborating on features and fixes for production web applications.</p></div><div class="date">Oct 2026 – Present</div></div><div class="experience freelance"><div><h3>Software Developer</h3><p><strong>Freelance</strong> · Remote</p><p>Successfully delivered end-to-end web projects for two clients, managing requirements, design, implementation and deployment.</p></div><div class="date">Jan 2026 – Present</div></div></section>
 <section id="projects"><div class="heading"><h2>PROJECTS</h2></div>
 <div class="projectgrid"><article class="project"><span class="ptype">SIH26262 · Compliance platform</span><h3>ARGUS</h3><p>AICTE approval and compliance prototype, designed to track statutory approval workflows.</p><ul><li>Role-based access across six user roles.</li><li>Deadline and document-expiry alerts with idempotent evaluation.</li><li>Append-only audit history; 24 passing backend tests.</li></ul><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div><a href="https://github.com/notarijeet/ARGUS" target="_blank" rel="noopener" class="projectlink">View repository</a></article>
 <article class="project"><span class="ptype">Synapse AI · Civic technology</span><h3>Hotspot 311</h3><p>Team project using NYC 311 service-request data to identify complaint hotspots and support resolution workflows.</p><ul><li>Interactive maps and complaint analytics.</li><li>REST API filters, pagination and search.</li><li>Case assignment, resolution tracking and audit history.</li></ul><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span></div><a href="https://github.com/AlfinTG/Hotspot-311" target="_blank" rel="noopener" class="projectlink">View repository</a></article></div></section>
@@ -1881,7 +1881,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
   }
 
   const SEARCH_ITEMS = [
-    { id: 'sec-experience', group: 'Sections', title: 'Experience', category: 'Section', desc: 'Full Stack Developer Intern at Qveto Technologies & Freelance work', keywords: 'work job internship qveto freelance', icon: 'work', action: 'section', target: '#experience', featured: true },
+    { id: 'sec-experience', group: 'Sections', title: 'Experience', category: 'Section', desc: 'Open Source Contributor (SWOC), Qveto Technologies Intern & Freelance work', keywords: 'work job internship swoc social winter of code qveto freelance open source', icon: 'work', action: 'section', target: '#experience', featured: true },
     { id: 'sec-projects', group: 'Sections', title: 'Projects', category: 'Section', desc: 'ARGUS compliance platform & Hotspot 311 civic analytics', keywords: 'work build portfolio apps repos', icon: 'code', action: 'section', target: '#projects', featured: true },
     { id: 'sec-opensource', group: 'Sections', title: 'Open Source & GitHub Activity', category: 'Section', desc: 'Live public GitHub contribution calendar for @notarijeet', keywords: 'github contributions activity commits open source', icon: 'code', action: 'section', target: '#github-activity', featured: true },
     { id: 'sec-skills', group: 'Sections', title: 'Technical Skills', category: 'Section', desc: 'C++, TypeScript, FastAPI, React, Next.js, LangGraph, Docker', keywords: 'stack languages backend frontend devops databases ai genai', icon: 'skills', action: 'section', target: '#skills', featured: true },
@@ -1891,6 +1891,7 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
     { id: 'sec-edu', group: 'Sections', title: 'Education', category: 'Section', desc: 'B.Tech ECE at Acropolis Institute of Technology & Research · RGPV', keywords: 'college degree university 2029 indore', icon: 'edu', action: 'section', target: '#education' },
     { id: 'sec-home', group: 'Sections', title: 'Introduction & About', category: 'Sidebar', desc: 'Second-year engineering undergraduate focused on AI & backend systems', keywords: 'about bio overview arijeet', icon: 'section', action: 'section', target: '#home' },
 
+    { id: 'item-swoc', group: 'Experience', title: 'Open Source Contributor · Social Winter of Code (SWOC)', category: 'Experience', desc: 'Jan 2027 – Present · Remote · Bug fixes, features & pull requests in open source', keywords: 'swoc social winter of code open source contributor remote pull requests', icon: 'work', action: 'section', target: '#experience' },
     { id: 'item-qveto', group: 'Experience', title: 'Full Stack Developer Intern · Qveto Technologies', category: 'Experience', desc: 'Oct 2026 – Present · Indore · Responsive React.js web interfaces & fixes', keywords: 'internship qveto react javascript production', icon: 'work', action: 'section', target: '#experience' },
     { id: 'item-freelance', group: 'Experience', title: 'Software Developer · Freelance', category: 'Experience', desc: 'Jan 2026 – Present · Remote · End-to-end web projects for two clients', keywords: 'freelance client deployment remote', icon: 'work', action: 'section', target: '#experience' },
 
@@ -1945,11 +1946,11 @@ try{const res=await fetch('https://github-contributions-api.jogruber.de/v4/notar
       filter: 'argus hotspot'
     },
     {
-      match: /(experience|intern|qveto|freelance|job|company|role)/,
+      match: /(experience|intern|qveto|freelance|swoc|winter|contributor|job|company|role)/,
       title: 'Work Experience',
       tag: 'Experience',
-      answer: 'Currently Full Stack Developer Intern at Qveto Technologies (Indore, Oct 2026 – Present) building React.js interfaces & production fixes, alongside Freelance Software Developer (Jan 2026 – Present, Remote) delivering two end-to-end client web projects.',
-      filter: 'qveto freelance'
+      answer: 'Open Source Contributor at Social Winter of Code (SWOC, Jan 2027 – Present, Remote), Full Stack Developer Intern at Qveto Technologies (Indore, Oct 2026 – Present), and Freelance Software Developer (Jan 2026 – Present, Remote).',
+      filter: 'swoc qveto freelance'
     },
     {
       match: /(hackathon|mlh|synapse|win|award|achievement|prize)/,
